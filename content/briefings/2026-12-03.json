@@ -1,0 +1,156 @@
+{
+ "title": "今日重點：八達通及永明金融爆資料外洩・黃仁勳閉門聽證會",
+ "summary": "本港近日連環爆出大型網絡安全及資料外洩事故，八達通及永明金融分別有大量客戶及轉數快資料受影響，金管局與私隱公署正嚴正跟進。國際方面，Nvidia行政總裁黃仁勳就晶片與國家安全問題接受美國國會長達12小時的閉門質詢。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "八達通連接轉數快遭黑客入侵 60萬項收款人資料被存取",
+     "analysis": "八達通卡公司表示在網絡攻擊期間，第三方經「轉數快」連接存取了約60萬項收款人資料，包括姓名、電話號碼及使用的銀行或儲值支付工具名稱。事件同時涉及少量交通補貼紀錄及個人八達通申請資料。這類大型資安事故突顯本港金融與支付系統面臨的網絡威脅日益嚴峻，市民應提高警覺防範精準詐騙。",
+     "sources": [
+      {
+       "title": "Octopus says breach involved 600,000 FPS records",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880094-20261202.htm"
+      },
+      {
+       "title": "八達通遭網絡攻擊 連接「轉數快」約60萬項收款人資料被存取",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880095-20261202.htm"
+      },
+      {
+       "title": "八達通：黑客取得約 60 萬項轉數快收款人資料 不涉銀行戶口號碼",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/02/octopus-fps-data-hack/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=octopus-fps-data-hack"
+      }
+     ]
+    },
+    {
+     "headline": "永明金融及私營醫療機構爆資料外洩 政府要求四周內交報告",
+     "analysis": "香港永明金融通報發生資訊安全事件，約11萬名客戶的個人、保單及健康等資料可能受未經授權查閱，幸強積金帳戶未受影響。醫務衞生局局長盧寵茂關注近期接連有三間私營醫療機構出現資料外洩，衞星署已要求相關機構在四周內提交報告。此情況對本港醫療及金融企業敲響警鐘，必須全面檢視並加強第三方供應商的網絡防禦。",
+     "sources": [
+      {
+       "title": "私隱公署接獲永明金融資料外洩通報 約11萬名客戶資料或受影響",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880107-20261202.htm"
+      },
+      {
+       "title": "私營醫療機構外洩資料需四周內交報告",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880076-20261202.htm"
+      },
+      {
+       "title": "香港永明金融：部分客戶資料或被未經授權查閱 涉人壽及康健業務",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880070-20261202.htm"
+      },
+      {
+       "title": "Data-leak clinics given four weeks to submit report",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880040-20261202.htm"
+      },
+      {
+       "title": "Insurers scan systems after 'ferocious' cyberattacks",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880039-20261202.htm"
+      },
+      {
+       "title": "永明金融資料外洩 私隱專員鍾麗玲指企業要下定決心做好網絡保護措施",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPclFKYXl3bmlVVktlN1h5ak1XVVRSakJXWUNka3R5cEdPR3JhbEtSY0l4TE5rM0R4Tk5UTEFPUG5LVDNRYzJtVzdlX2FPMHpwaW8xQnlETFJjRGZFaU1KRlZESTFyWkUyZWJaYW1TVkFNV2FzSl9odkVuWjhGWE00Mnd1aTBhb3R6S290Ym40OW5ETEFiLWtvZ3BjWmJZTkRXTlVTb3kzc05UNVZOQ3poanU4UWJ6WDgtZ2ppZFc4S2ZSTm9iMTRwQ2NlbnlhcVpfcDBGUTM4TFUzQXJYM1dhMWhETS1VY0QwRzRfT0dEOG5UNjV6d3c0aUZsUVFhWl9ONHRUaTJjRE84QmloWVNZNTNZa2pSR3VhbXVsY3oyX05nY19tVDhjcEJKN05icTFfZzJaRDA4cnVmYURwNmZqeGx4LUdraXZfQWF6M192LU1tVWdPYUZ0cHNRRjZ3SmVrYjc3VEx2RVg2cHZtNHhUSlh4SHF2R2lZaUJsUHd5eVlESGU1Z2hyRmdhR2pDSmh2YUZZUkhiT05RZUFFdE12VTFiOHZGSk5QQVRZdmFTYlAzRXdsSjNLa2psM1g5RVBsSGh4eXhqWTZlOXZVSWIxVzVGNGdRdWhOWXBKSTIyWkRlWEFMZkdwTXVkblFMbmhadjNseVZ4VXNHOHk1d3lZX21tcVZ6Zw?oc=5"
+      },
+      {
+       "title": "香港永明金融部分客戶資料或被查閱 涉人壽及康健業務",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/02/sun-life-hong-kong-unauthorized-system-access/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=sun-life-hong-kong-unauthorized-system-access"
+      }
+     ]
+    },
+    {
+     "headline": "金管局指今年接獲18宗銀行客戶資料外洩事故 全數涉第三方供應商",
+     "analysis": "金管局數字顯示，今年以來未有本港銀行電腦系統被成功入侵，但共接獲18宗因第三方供應商導致銀行客戶資料外洩的通報。金管局預警騙徒將利用這些外洩資料編造更難識別的騙局，呼籲市民切勿點擊不明連結。這對依賴外判服務的本地企業而言，加強供應商資安審查已刻不容緩。",
+     "sources": [
+      {
+       "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880096-20261202.htm"
+      },
+      {
+       "title": "金管局接 18 宗銀行客戶資料外洩通報 籲經官方渠道核實",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/02/hkma-bank-customer-data-breaches-scams/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkma-bank-customer-data-breaches-scams"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "黃仁勳接受美國會12小時閉門質詢 否認向中國洩露敏感資料",
+     "analysis": "美國晶片製造商Nvidia行政總裁黃仁勳就晶片流向及國家安全問題，接受國會眾議院兩個委員會長達12小時的閉門質詢。他在聽證會前發表聲明，強調從未向婚外情對象黃樂提供敏感資料或視其為間諜，但有國會議員批評其對國家安全疑慮「蓄意視而不見」。事件可能對Nvidia的合規審查及未來業務布局帶來潛在變數。",
+     "sources": [
+      {
+       "title": "黃仁勳：沒向黃樂提供敏感資料",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880092-20261202.htm"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+      },
+      {
+       "title": "美國會議員指黃仁勳對國家安全疑慮「蓄意視而不見」",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880046-20261202.htm"
+      },
+      {
+       "title": "黃仁勳告訴國會，他不認為自己向所謂的中國間諜洩露了敏感資訊。",
+       "source": "BBC",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOFNrSU5SbnhFc1hlQl9rWXB0RGR3ZEhqb0ExYjV2NmlwQWZ1ZjdxRVlId1NqLVdNbDhtSHVnWlRXUmYzN1R1aFlIb0Q4MGJrYWZnQ0FaV0lNbXJSa01uX1B4ZU1Gb1HSAWxBVV95cUxQOHd2Sl9iQ0dEVUJEZ2F1cDFNTFNtOTBXa0ZLQUlMN0lWc0MtaXRDdVFmY2xsR1d3R28yN1h1TFlQLUJkeUVmcG96Qnd6QmQyRXFQWlhfaEtWaGZBYWhzWkhOSHc1YmVQUHhVOTc?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "港交所成功完成Core Climate碳信用代幣化試點計劃",
+     "analysis": "港交所公布旗下的國際環境權益產品市場Core Climate已成功完成碳信用代幣化試點計劃，透過場外交易進行代幣化碳信用結算。此舉標誌着香港在推動綠色金融科技與資產代幣化方面取得實質進展。長遠有助提升本港作為國際綠色金融中心的競爭力，為區內企業提供更多元化的減碳融資工具。",
+     "sources": [
+      {
+       "title": "港交所於Core Climate完成碳信用代幣化試點計劃",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880067-20261202.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "美國國務卿魯比奧憂俄烏戰爭擴大 北約外長會聚焦區域安全",
+     "analysis": "美國國務卿魯比奧出席比利時布魯塞爾的北約外長會時表示，憂慮俄烏雙方互相攻擊電網及煉油設施等行動會波及更多歐洲國家，演變成更大規模戰爭。事件凸顯地緣政治緊張局勢持續升溫，對全球能源供應及金融市場穩定構成隱憂，也為跨國企業的風險管理帶來挑戰。",
+     "sources": [
+      {
+       "title": "北約外長會舉行 魯比奧憂慮俄烏戰爭可能波及更多國家",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880103-20261202.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日焦點全面指向網絡安全與企業資安防護的漏洞。從八達通和永明金融的大規模資料外洩，到金管局揭露今年所有銀行客戶外洩事故均源於第三方供應商，在在顯示本港企業在數位轉型與外判管理上面臨嚴峻挑戰。隨著AI技術被黑客廣泛應用於發動攻擊，企業單靠傳統防禦已不足夠，必須從供應鏈源頭加強資安治理，以重建公眾對數碼金融與醫療服務的信任。",
+ "en_summary": "Hong Kong's cyber resilience faced a severe test as Octopus and Sun Life reported massive data breaches, while the HKMA revealed 18 data leak incidents linked to third-party vendors this year. Globally, Nvidia CEO Jensen Huang faced grueling congressional testimony regarding chip diversions and national security.",
+ "date": "2026-12-03",
+ "model": "gemini-3.5-flash-lite"
+}
