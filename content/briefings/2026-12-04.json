@@ -1,0 +1,203 @@
+{
+ "title": "今日重點：港交所擬延長交易時段、Nvidia黃仁勳國會作證、天文台推AI氣象預報",
+ "summary": "本港今日焦點關注港交所研究增設早晚交易時段以吸引海外資金，以及中電獲批增加資本開支支援北部都會區數據中心需求。國際科技方面，Nvidia行政總裁黃仁勳於美國國會聽證會回應晶片管制與走私問題，而國際刑警大會亦警惕AI濫用帶來的網絡安全風險。",
+ "sections": [
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "黃仁勳出席美國參議院聽證會 否認故意售受限晶片至中國並回應走私疑慮",
+     "analysis": "Nvidia行政總裁黃仁勳於美國參議院聽證會作證，表示公司嚴格遵守晶片出口管制，未有故意向轉售中國的客戶出售受限產品，並指出晶片走私源於供應鏈漏洞。他強調維護美國在人工智能領域的優勢對國家安全極為重要。此事件凸顯全球高階算力供應鏈合規審查日趨嚴格，香港及海外科技企業在採購與部署AI硬體時需加強供應鏈透明度與合規管理。",
+     "sources": [
+      {
+       "title": "黃仁勳出席美參議院聽證會 稱受限制晶片無售予據信會輸華的客戶",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880251-20261204.htm"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      },
+      {
+       "title": "黃仁勳公開作證：含英偉達晶片電腦遭走私 沒故意售受限晶片至華",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxPMnY0T0h4Z3prVjh0Y2F0QzF3WkFqajZwNGN3RmphT3YtN2ZuN0JJMUVpaDVwYnJwZGlocU1zVC05R01pOWRXVFhUMHZ5MW85SUhxbGZ5SDE3djdtTk9mQlVqQWswdEctWWNCLWlqZUR0eGZYNllxREszRUVFaWhSLTU2TkdYQzc1cFV2NXQtNFQyaUZUdXdFUU9mazJVMGNPS0dqdlFZM21oS190U0tyYnA5TG5GN3JYMTFLc3hqbUYtblVPMC1XYnpVUFo0aXFfc3hjdmJ3WkIwcmp2OXNFTTRVb3FpbHQ5WWNDLTE5WmVhNW0xalVXYVQ2c3p5TGhEbVU2WV9KYUtIanZJbllydjZfS0JaZk9aamluSEdsYzA0RlJMY2RzVFZHZ3N3UVkxYUw5TFZQWlQtVUV2clktTFJpWk11TjQ0SFJfQmk5VDBSZXg4cGRadGk1V213c0pOZkctS0ptSWh2SXc1bk5YbnpCSGdjTmRtdGF5S1NTb2hSbHlYMlVpZlUtcHd3SXAtZV9nN2xFMDhTNXNnb3pMM0ZMblE?oc=5"
+      },
+      {
+       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+      }
+     ]
+    },
+    {
+     "headline": "國際刑警組織大會在港閉幕 警告AI技術普及降低網絡犯罪門檻",
+     "analysis": "一連四天在香港舉行的第94屆國際刑警組織全體大會正式閉幕，會上專家警告人工智能快速發展降低了網絡犯罪的技術門檻，讓黑客更易自動化利用系統漏洞。本港警方與官員強調將深化國際合作，共建反詐騙與網絡安全防禦體系。這提示香港市民及企業，在享受AI技術便利的同時，必須同步加強資訊安全維護與防禦能力。",
+     "sources": [
+      {
+       "title": "Interpol adopts measures to tackle evolving threats",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880224-20261203.htm"
+      },
+      {
+       "title": "AI助長網騙 刑警會決議增情報交流 INTERPOL主任：「AI滲透」自動鑽漏洞 日常需做好防範 - 20261204 - 港聞",
+       "source": "明報新聞網",
+       "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxQdnd0SFdqMUZ0OVU2bE5VeWt2bldqM2FJWHNvUVFNYlBGZzZmdFdaVVo4TE90RVpKNkFyb2tmNTRQQ3QxNmtYSktPZGxfMHZnOHRyVGIwaUFzUGhsMUlfZmJENHJFVEZMOUZ5UFdyenlnRk9oTFFweGk5b3ZwV3hoYXEtVGY2YVVvaTh6ZWQzdldwd1g1WDdqX0FvcEZZa1B1NXZ6VWs4Q2owMU9ldnJRT0pOWk9hVW9fTTZDdjdoeDV3dThoS2tPTDFKUGhZZ01DWkVRLVVZelQzbnVZMG8yeE0zeHpzT3RjMEZSSHpuVl9CX1BTYWFkNHZUZ29pY3Q3TlpuT180NjVpSDNtd05rWWtmelVQLWVOWEVHeThQelFSOC1WZ3VZRHRVTkV2M1ZPX1lhODRLN3BZSlVucnJJckE5ZEx2YWtJa2JibkFwQUxEcERXUXlTX0tZV2JnTVhaTGNEMzBJVDNNWGhzeHI2RUpjOXVoVkI5MkxRRjNXMXdIcWJqN09xdnRuQWZwa0RDbnpUS1NWelhhbGlueHp2NC1PNkJEZC1BZmZKbHdnWlVtcW5ReVh0dkdhLXVhX181b0JEQUhhekF5STY3N1hTdUdvbS0xVXpvUFQ0NDhIejdEcVd3X2FPMG9aSWxpT3J1MjVqTUp6R0tDMEVnN2l5aU1rQjdSbHpGQklKMmtCR19wd3lHeDNYeDNGUjAtLXRKekphTg?oc=5"
+      },
+      {
+       "title": "國際刑警組織大會閉幕 王小洪：會議成果豐碩",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880225-20261203.htm"
+      },
+      {
+       "title": "Interpol assembly closes in Hong Kong with action call",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880204-20261203.htm"
+      },
+      {
+       "title": "AI lowers entry barrier for cybercrime: Interpol",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1880205-20261203.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "天文台擬明年夏季推出AI熱帶氣旋預報 本港氣溫創12月新高",
+     "analysis": "香港天文台計劃於明年夏季推出結合AI與數值預報模式的熱帶氣旋概率預報，提供未來9天熱帶氣旋路徑與演變資訊，同時本港錄得12月破紀錄最高溫28.9度。世界氣象組織亦警告厄爾尼諾現象將持續至明年3月，可能引發更多極端天氣。天氣預測精準度的提升將有助本地市民、物流業及公共事業提前進行防災與應變規劃。",
+     "sources": [
+      {
+       "title": "天文台擬明夏推AI熱帶氣旋概率預報 研天氣預報延長至14天",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880232-20261203.htm"
+      },
+      {
+       "title": "世界氣象組織：破紀錄的厄爾尼諾至少持續至明年3月",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880203-20261203.htm"
+      },
+      {
+       "title": "天文台錄得12月破紀錄最高溫28.9度 世界氣象組織料厄爾尼諾至少持續至明年3月",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNMGtyVjdLR0RSbDYwMTNQWFJWeVJIRlJnNS1aRWRDS0w0NFVvUmZVaXlvcWZwcVgtNDFoZUhyZmpjX0dtVUlxM0t1ZVgtbDVnNzRwMTZva2swTmRncHI3ZWZJYTF3eWVINWFsQXN1QzBobm5GUVhyY0V2SzZOUW5ia3V4QzcwYnkwM2xZTGV2RmpXYU9nMUNYdWN4SjZfZ3N0S1pjNGZVcm4tbE1DU3RsTThvT2FpLTdFbWZZbnRnMWx3aWQzUXZBY1Y2bXZpdWlXV2xWTGJuZkRRRFVRV1JFUVpPV2loVEV4UXFaQmlNYVlneFJEb3ozU05HdlY2ZUtidVduWk1zdWkzYV9JMVc3bFhQem05SlRlTFRTcHVUYTR4eU5WczJ4NVpJdVNQT2piSHpXLVFuSU9IUXJ1NHFVek0yQzRJQXdvejVnTUZtOVBzekw4U0hVMk5jYXRmNVNETnozUXoyZnoyWDB4S09RdGZoaHA1b0FvdGkwcnlETkl4X1BEVkJsajl2ek9ILXZjSjZZSldJejBVNUx6MVRMWWVwZWhwWndFNXIyZC00ZDVNSFlXd01pWXpoRzNfbC1MNWZIbk1PYVQ3cFp3U0N5ekFmbHlHMFdKUUZKSEgwaWptY1Ywc3hFYUQ3aWZueDkxdllTdV96ek83VEctZ21wNi1UQXAxU3JUMEQyMFZsWG5QTXVrLUg3bWh4UQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "粉嶺及上水一帶傳出不明異味 逾20人不適送院調查無發現毒氣",
+     "analysis": "新界粉嶺及上水一帶多間學校與住宅區懷疑傳出不明異味，導致至少22名市民及學生感到吸入後身體不適送院治療。消防處及環保署派員調查後，未有發現有毒或可燃氣體洩漏。當局持續追蹤異味源頭，事件亦顯示政府對社區環境突發狀況的快速應變機制。",
+     "sources": [
+      {
+       "title": "粉嶺傳不明氣味至少22人感不適 消防未發現有毒或可燃氣體洩漏",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880230-20261203.htm"
+      },
+      {
+       "title": "上水粉嶺一帶有異味23人不適送院 消防署及環保署未發現不明氣體或異味",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQeGhjRWFDMTltMFFNRkRGbXI3NEc2Y19JQXdyaVFFUHd4UzZYd2ZNLXRMSnQ1WWsyUDZPNldzWWxLNS1RX0drNVZoNDZXOFRVZDZGTk55SXBEWVktRDA1bUxrd3pjY2ZwRExVR0RnUkdvYVFtZ08yUlBfUnBBQUdjdHRycGlrZjR0bTdUSTdQT19ReGlEbUY0RTJ2Yzk1emJUOS16VmNSYjloUXFacjVkRUNKeDQ3eGJmd2NROU55MDhyTGl4QVE5N1NwZmZEdGl2MzRhWEtjajNxbGRET0ZRWVFRZlAtbE9BbmRzZU9OdW1lRkVydkd5QmNVTVExUDJXU3RJM3pJNng5RVZpb2JVbkxaT2oydWV1OW5LMUZXQ1pHek5INm5FbU05ZGtBZG0yR211ZVozQ3BoOHJtWElBanlCRFFDei1TNldGb1JXdThfUUZ1Vlpsb0R5TUpMS1BqeVpQVmRuQWIxVTgxMFg5WlhGQWFiNWQyZXdJcVlvR0NMNWItWGpxdUFLRk9mN0NNTmtGTDVnVnJMajNNY1VGWDlIakw1anRTUUNKMGw4LV9VUGNCQ29FUEpoVGFxemJh?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "物聯網企業Samsara第三季業績超預期 展現企業聯網資產強勁需求",
+     "analysis": "物理網絡與IoT解決方案提供商 Samsara Inc. 發布第三季業績，調整後每股盈利達0.24美元，優於市場預期的0.19美元，並提供樂觀的第四季指引。公司業績持續成長主要得益於企業對車隊管理與物理資產數據化的強烈需求。這反映出全球物聯網產業正穩步擴展，各產業透過IoT提升營運效率的趨勢明確。",
+     "sources": [
+      {
+       "title": "Earnings Flash (IOT) Samsara Inc. Posts Q3 Adjusted EPS $0.24 per Share, vs. FactSet Est of $0.19",
+       "source": "www.marketscreener.com",
+       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFlWdk1ZVTBKaEhEb1FQalpya3hkVnQ1REp3elB0blA1R3JGbnhkN2tLU0RoRE9YXzRQWkduUmhZMmZTbnY4V3hFQkhJdHp6ekFnQ21nTmFiYnI1MVpDeWFyLURzSzJJQVFoWHJtM3R4Ykw2RUlYRGNfRDV0cG5NZlhRd1VOeG00RkxUYl92SEd0eE5McWVQVXd5OXVjdTN5YUdWMm1ZVzBtbkVZT21DSUxnMDd3X0FCc0xRLW1xd0IwQVFGV2FxaUdXTjQ4aUtRbkdLY1ZlWXd2Z1k?oc=5"
+      },
+      {
+       "title": "Samsara Inc (IOT) Tops Q3 EPS by 5c; offers guidance",
+       "source": "StreetInsider",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkRJQnRkeGNxdVpLNzQ2cWtIcnpBVk16M1BGMXpRaDJmVU9nZkJfVWIwc2s4NmJSOFk5YXNNMC12d3pFQnR1bWdHVWtRdmk0S01BVUVvYWdSVFd4Vngya3FwRzk3djU1NENoOFRMMEozSDR0dXNLRTRkZXpKQnE2aXVjZVpPWlhZMzVjQTl3M1lPYXJfd2VLOGs3RlZrLU9vcXhnTnlxTzQ3Uk9ZTFN0VA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "港交所探討增設早晚交易時段 業界料有助吸引歐美資金接軌國際",
+     "analysis": "港交所發布討論文件，徵詢市場對新增早間及晚間交易時段的意見，長遠不排除推行接近全天候交易。業界及團結香港基金表示支持，認為與美股及韓國交易所延長時段接軌勢在必行，初期建議先涵蓋藍籌股。此舉若落實，將便利歐美及跨時區投資者交易港股，有助提升本港證券市場的流動性與國際競爭力。",
+     "sources": [
+      {
+       "title": "分析：港股延長交易時段勢在必行 料可增加海外資金參與",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880223-20261203.htm"
+      },
+      {
+       "title": "團結香港基金：支持研究增設早晚交易時段 建議初期只覆蓋藍籌股",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880211-20261203.htm"
+      },
+      {
+       "title": "港交所：不排除日後推行接近全天候交易 惟現階段應循序漸進",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880210-20261203.htm"
+      }
+     ]
+    },
+    {
+     "headline": "中電獲批調高資本開支至542億元 支援北部都會區及數據中心用電",
+     "analysis": "政府宣布行政長官會同行政會議批准中電調高2024至2028年發展計劃總資本開支上限至542.47億元，增加約13.15億元。開支增幅主要用於配合北部都會區發展、新數據中心及長遠零碳能源輸入的電力需求，對2027和2028年基本電費影響每度電少於1仙。穩定的電力基礎設施擴建將為香港創科發展與新興科技產業提供堅實後盾。",
+     "sources": [
+      {
+       "title": "中電獲批調高2024至2028年總資本開支估算至逾542億元",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880220-20261203.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "俄烏局勢升溫 歐盟成員國同意收緊俄羅斯公民簽證政策",
+     "analysis": "俄羅斯與西方陣營緊張關係持續升級，俄方批評英法領袖有意延長戰事並發出警告，同時德國因駐烏克蘭使館遭無人機襲擊而召見俄大使。另一方面，歐盟成員國同意收緊對俄羅斯公民的簽證發放與審查限制。地緣政治衝突加劇推高全球供應鏈風險與市場不確定性，需持續留意其對全球經濟的後續影響。",
+     "sources": [
+      {
+       "title": "克宮：若波蘭在烏克蘭領空擊落俄導彈 將採取回應措施",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880253-20261204.htm"
+      },
+      {
+       "title": "俄羅斯批評英法領袖有意延長俄烏戰事 召見兩國大使",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880252-20261204.htm"
+      },
+      {
+       "title": "歐盟成員國同意收緊對俄簽證政策",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880249-20261204.htm"
+      },
+      {
+       "title": "德國宣布召見俄羅斯大使 抗議駐烏克蘭使館受損",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880250-20261204.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "隨著港交所積極探索延長交易時段與國際市場接軌，香港金融市場正在展現強大的適應力與開放姿態。與此同時，中電調高資本開支以支援北部都會區與數據中心建設，反映本港科技基礎設施正在加速完善。然而，AI技術的普及亦帶來新型網絡犯罪問題與國際晶片出口限制等考驗。本地企業與機構在拓展創科業務時，必須同步強化合規與網絡安全防禦機制。",
+ "en_summary": "Hong Kong Exchanges and Clearing (HKEX) is consulting the market on extending trading hours to attract foreign capital, while CLP Power received approval to increase capital expenditure to support data centers and Northern Metropolis developments. Internationally, Nvidia CEO Jensen Huang testified in the U.S. Senate regarding chip export controls, as the Interpol General Assembly concluded in Hong Kong highlighting AI-driven cybersecurity risks.",
+ "date": "2026-12-04",
+ "model": "gemini-3.5-flash"
+}
