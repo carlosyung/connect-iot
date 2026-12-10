@@ -1,0 +1,213 @@
+{
+ "title": "港銀跟隨美息上調最優惠利率 AI Agent「Muse」登陸香港",
+ "summary": "美國聯儲局宣佈加息後，香港主要銀行隨即宣佈上調最優惠利率，為今年來首次；同時，Meta個人AI代理服務「Muse」正式登陸香港，吸引大批本地用戶關注，但資安風險亦引起當局關注。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "本港主要銀行宣佈上調最優惠利率",
+     "analysis": "隨着美國聯儲局一如預期加息0.25厘，金管局隨即將基本利率上調，滙豐、中銀香港、恒生及東亞等多家本港主要銀行也相繼宣佈調高最優惠利率與儲蓄存款利率。這是今年來首次加息，將對本港多個行業及市民的借貸成本帶來負面影響，促使企業在資金運用上更為審慎。分析認為，此舉反映宏觀經濟環境及資金成本的最新變化，市民在置業及財務安排上需作相應調整。",
+     "sources": [
+      {
+       "title": "Local banks raise interest rates",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm"
+      },
+      {
+       "title": "東亞銀行調高港元最優惠利率0.125厘",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881040-20261210.htm"
+      },
+      {
+       "title": "恒生上調港元最優惠利率至5.125厘",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881028-20261210.htm"
+      },
+      {
+       "title": "總商會：加息對不少行業帶來負面影響 促使企業更審慎運用資源",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881025-20261210.htm"
+      },
+      {
+       "title": "HKMA raises base rate by 0.25pc, in line with US Fed",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
+      },
+      {
+       "title": "美國加息｜滙豐中銀等四大行上調最優惠利率12.5點子 今年來首次",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPTEs2VDFXRnY5T2dvdFBLTHQ5RWVLNF9lUzZ4UExWYVFDOHA4dENpOHl6Z2RtYnk5WnUxalBRTXM3cGJZay14aVZYNXlwX2xZLWRsTWpFeDFSaE10ZERzd012QkZXTFRJT0FXbHJoVmpuN1lHa1dKSm1PeG5DMjZQRDJtOHB3Tm9MeElvS0xfajhVd2kxV0tZX1FKNlM5MU1UR0Ywc0hSMVlOaDZHOG1BczZsV2tnVmlzUklVa1dOX21LWE5NZUhtQVczTERtY3RmRGFfYTRKTDVwVW9mZm1RdG9aQ0JBQmtFcU9qalBWMU1uOVdXeXJCZkFabVVZekQweGdfVnhidTFpUVMzSlhyMjJIOUlYUmZ0S1oyc0V4dDFNSTBRQm9UYy1kV2xDQnlvLXVyQnJ5MUUtYTZlTENzcWhHVGFNU19XTHYtNl9yODdiaFc5cFliXzhuU0RPRkM3UGM3eWJHaVBZZlliZXZkbEJESXk4cHU0OEQ2VVBYdGJnbHVmVDd1TExqSDhIb29YVnU0UTg2cnAzcEFLLXZaNklwNjYwRUxYRkoxSF96bXRJOEE4Z0E?oc=5"
+      },
+      {
+       "title": "《HIBOR》美如期加息25點子 一個月港元拆息升至3.645厘 再創逾一年高(更正)",
+       "source": "Yahoo 財經",
+       "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPc1IzTnczc2lGeDRYMlhLRFFpUHNRUlZlZEhuUTFCSjd4Rm8zT1ZCelFnZ0Z1M2ZCYks0a3VGTW9ram16WUNyeTNEbUlLNzkxbjBlSEduMXBIN2l3UTJhemxQUGJkVjhxZWFuLVZjVWJLZDl5TG9uOHVjZE1sdjk1WV9RVUlIenQ5VkRhTlVyLTlUWTBXa2VjZ2JDbXA4bVRuamZPUjlkRTZSSUQwRjRzTTFSSmNVTDQ0QjhPWk5tNGlXazRsTV9Oby1KUE9lSmh1cTNpVnRFOEFWcXNVOENxRTU4QVliZnpiU1AtSkVqNWdheXU1LUpGaGhSR2JEdEM2NGJtUEZNbno1OTFkeGw1Q0NIMThTeGw3WXE2VjRWVXVaNUx3WlJVTHRUNXVDNy1LS0hRMFR6N2FZLUJoemI2YTRvU3d3VklRdEhfRmcxWFl1LU1lWWc?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "消委會測試47款5G手機表現全部良好",
+     "analysis": "消委會發表由多國消費者組織合作進行的5G智能手機測試結果，涵蓋47款本港有售的型號，在網絡安全、私隱及韌體升級等範疇均取得良好表現。測試同時指出，市面上的新型號手機未必有顯著的突破性升級。這為香港消費者在選購流動通訊裝置時提供了可靠的客觀參考。",
+     "sources": [
+      {
+       "title": "47款5G手機測試全部表現良好 消委會稱新型號未必有顯著升級",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881058-20261210.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "Meta個人AI代理Muse正式登陸香港並引發熱潮",
+     "analysis": "Meta旗下的個人AI代理「Muse」即日起正式在香港推出，吸引大量本地用戶註冊與試用。然而，市場上亦出現假冒的「山寨App」藉機盜取用戶密碼，資安專家提醒市民下載時務必認明官方渠道並做好私隱授權。行政長官李家超強調政府推動人工智能發展時會以安全治理為先，確保發展可控。",
+     "sources": [
+      {
+       "title": "Muse 正式登陸香港！免費用戶即搶專屬 @muse.ai 電郵 功能介紹＋登記教學",
+       "source": "unwire",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IVEdiQmNiM2NjUGJIWmNXZW5YNjJYUjBESF9ZTjc1eVBORlJiNUNOaEtKanRIN25zdUtPX2RRMEN6TDhmRmp3Xy1oQWRXZnR3cndTQzFn?oc=5"
+      },
+      {
+       "title": "Meta個人AI代理Muse登陸香港 專家教路如何主導授權守私隱",
+       "source": "星島頭條",
+       "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNb0ZWWFNsbDhFN2VEaUxuek5sbTVaRTcxRUVWSmN3VkJaQmtkTVd3TGxmeFQ2MDZrMzV5a3hzUWd0T0hkQVBxUVg3UVZQdk9MQXg5N3gtX1dXek5VQ2IyTG5oYUM3N2xRcVZTeC1iSGhreVNSS3doeDlaU1BMemdUeHBteGd1OGRtamtZX1FEUGNEQzAyaFJ2ckRWVlhBdVR0V1E5aVgtQXUxQXhfY1BhcVpqVGpEQjNuUVNRTWVMVkc3b0dxWmdPazNNRk5tVGVvR3MyZm9aaTdSdXBKamx6VjhKbHZzWmNyODRFTzhlVHFmbjVxVzBhckJuRG5fRWxHVE1ELXRxaUVwakItSGszZFFiVG55cXk1WWg0TlJPQkY5dmw5V2xVU1g5bHRocFFfQ1JUZUQ3UjRIMS1mWmc0STF5enlqNEFWMU1YN0xEdVhoQU9wQ2t6cGNnbEFlR2RP?oc=5"
+      },
+      {
+       "title": "李家超稱政府致力推動AI發展 堅持將安全放在首要位置",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zdHB5ZlZqLVBlU0UyTzRMdGI3WmxSTnZ2TFFUZ19MZTVNTy1Nd1BFUnNGU0Q3N1pRcWNVYkVCSVZiUHE4TFY4Ni1QVjBWRjh5bEd6cnJnR2lzUFh2TXRvbUpFeVJuWjlrUVlwLWtJNA?oc=5"
+      },
+      {
+       "title": "MUSE 香港推廣碼收集區 (不斷更新中)",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/10/muse-invite-code-hk/fun-tech/?utm_source=rss&utm_medium=rss&utm_campaign=muse-invite-code-hk"
+      },
+      {
+       "title": "假冒Meta Muse AI山寨App攻陷香港 專家揭「戶口認證」偷密碼陷阱｜數碼生活",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNazM2cW1NTmNDSmVNM05LYnVaaVJRU1pGNWRYYXc4bGRVejhqelEtRUxtc3JOaDlPdWgtUUt1QUV0bFVHS3NkUHdnMm9PNWpWQWtIWnl6RHVOQm5IVXMwbU0yZTV1OXBDeW0yRFJNejRuYjdwZWVpelJxdnJwbEd2aVM4UTcxMWgyc3FzNVJjTWVSWjZkb2plclBtZTdJeDJ0ZnlVSHJycmVKZUhYM05mLXh5VWxmWkZ1TmxmMHc1QWYyejRBZGp3V3RlQ3VEQ1lXS1hJeExkbkhVZWQtVk1ROGc2SlZtcUZVRGowWHc3Q1RwZ2FVUER0YWZIeDNFeGttSTZpbnNEUDBJMlpET3E2b1dQbk1vZEhYX2FXOUNRWTJGYXN0YmRGUDlqQkpYX1A4VFc2eFRnLVZ0bW4yVEtrN0xBTS1mUWVfemc5X0FjRDhvV2Fsa2ZzckJzclFubXh1RGNRdThaWV9rMVphcU9jRDFCRnNMeU9ha01RU2J3?oc=5"
+      },
+      {
+       "title": "Muse AI 即日起香港可用 人人都可建立個人智能助理",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPdnNRMGhsWmljellYYVFvOUEwamRXTFpjc3VCNWtHbTJJSFktTjdpcXpHazZZNFJmbTZPT1JvWC1LS2prREtoN243d2N5cl82YzhKbUNVeGRCVjJkbHNTbzRsNzZ3NGRVdmFKb3VPTF9SQnFZV3NYb21KTXNmSF80RUhZejVqTlVrYnc4LVYtMGVZSGpjcDEzcVhhQ3o5N08waTBMQk4yUUJ6aDFxekUxLTQwRjlWcGFjUERoQjNQendvdzNwMENITDgyaWhZakR4Zkc4MVhQZDJqaXN1QUFmZE42ZWNfdmd1bF9VZjVLcTlfRHBzaFVEa2s2UDliM1NHbHdBbVMtWTNBRjE3eUV5UFdtU2JrejNJME5sbTgzYm0xOGdXZm9sbVZ3RGE2OVhzSDAzVWd6Z0MxM24ycWpCWU1IOA?oc=5"
+      },
+      {
+       "title": "專訪 Meta 大中華區副總裁梁幼莓：解構 Muse 私隱防線、企業對接與 AI 代理未來藍圖",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/10/meta-jayne-leung-interview/ai/?utm_source=rss&utm_medium=rss&utm_campaign=meta-jayne-leung-interview"
+      },
+      {
+       "title": "Muse 香港開通 | 2 個月試用感分享 在美國旅行救我一命",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/10/meta-muse-hong-kong-two-month-review-grok-bot/review-2/?utm_source=rss&utm_medium=rss&utm_campaign=meta-muse-hong-kong-two-month-review-grok-bot"
+      }
+     ]
+    },
+    {
+     "headline": "金管局與創科局高度關注AI網絡安全威脅",
+     "analysis": "創新科技及工業局局長孫東指出，面對以AI技術發動的網絡攻擊，現時黑客的攻擊實力超越了城市的防禦，形勢嚴峻。政府早前推出的免費中小企AI網絡保安掃描服務已收到近500宗申請，金管局亦對涉及AI的網絡攻擊及資料外洩事件表示高度關注。這對本港企業及金融機構敲響警鐘，必須盡快檢查系統漏洞以保護核心數據。",
+     "sources": [
+      {
+       "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881033-20261210.htm"
+      },
+      {
+       "title": "Cyberattackers stronger than HK's defences: Sun Dong",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm"
+      },
+      {
+       "title": "政府推免費AI保安掃描接約五百宗申請 孫東籲企業及銀行盡快檢查保護數據",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQVTFwYjMwWnVDMGhUaGNfWVRnWlViS1dodlp0cmFHVDNCcEM0bHdaR2lMRTIxN1NOMjNwaER0WVg3M0hrVE9lc0xTRktGaUI3ak9MWHN3YzI2X0R6dC1Zc0xJMERRZVgwY2RpTUMxNmZEYmRDejM2ZDRzYVE2NHo1akN1REVQZmdISHVsRHROc2tWMDJJalBnbnAwcG45czVVcy10TGdETVdiMmFZMGRTbEI1aFZZYzZTS0cwWmFBYTVSdlliWldoUDlJWHhKN3VHVzJqVWpXT3BqaVRiaFFUYmZLS21NUkVkRW93bzU3cWtrSFc3amtQV0VKXzdLRTIxWllkVGxXcEVYVUt0bHNVMHJ0TGQxNXc0VkJoZ1V0QUozNlV6ZnlGMzNCbXNXOU9uSGFhaHJVOXVmM0lPUDctNEUxWHpZTkFHLWN5RjFmX1FHaDlqS3lXbC1XWGtDRmkxUVFDSy1SaHhXR0NyUVJSbVN3VmJXelAzaGI3TlNRcThiRzl1ZGtQYzJOZU1uNXJGV18ydU1pZGl3bzRxQVhRSDJLdkZ5dGVvbFlzVUJyc0M5V0l6b2tLOS03RnYyM2pXdHYtQ1h0ZW9oYk0?oc=5"
+      },
+      {
+       "title": "孫東：免費 AI 保安掃描收近 500 宗申請",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/10/hong-kong-ai-security-scan/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-ai-security-scan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "恒地綠色融資引入氫能及電池儲能系統供電",
+     "analysis": "恒基地產與多間銀行簽訂綠色融資協議，部分資金將用於中環旗艦項目Central Yards工地，引入氫能及電池儲能系統。項目利用堆填區產生的生物沼氣轉化為氫氣，透過氫燃料電池發電機為工地辦公室供電，藉此減少對傳統柴油發電機的依賴。這項物聯網與綠色能源的結合，體現了香港地產界在推動工地減碳方面的實質步伐。",
+     "sources": [
+      {
+       "title": "恒地為Central Yards工地簽訂綠色融資協議",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881051-20261210.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "中國信通院發布12月方升大模型基準測試",
+     "analysis": "中國信息通信研究院公布12月「方升」大模型基準測試結果，Anthropic的Claude Fable 5.2奪得綜合榜首，而稀宇科技的MiniMax M4則成為前十名中唯一入選的國產模型，並在多項推理測試中表現突出。這反映出內地大模型在邏輯推理及綜合效能上正逐步追趕國際頂尖水平，為科技業界提供更多元化的技術選型。",
+     "sources": [
+      {
+       "title": "方升 AI 榜 Claude Fable 5.2 居首 MiniMax M4 內地唯一入前十",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/10/claude-fable-minimax-m4/ai/?utm_source=rss&utm_medium=rss&utm_campaign=claude-fable-minimax-m4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "貿發局預期今年出口強勁明年增長回歸正常",
+     "analysis": "貿發局預計本港今年出口按年錄得顯著增長，主要受惠於人工智能上行周期帶來的電子產品需求；展望明年，增幅將回落至正常水平約10%。儘管增長放緩，但由於亞洲已深度融入AI硬件供應鏈，香港作為區內重要轉口樞紐將繼續受惠。這為本地物流及貿易業界提供了審慎樂觀的前景預測。",
+     "sources": [
+      {
+       "title": "貿發局：AI滲透度提升支持消費需求 明年本港出口表現繼續受惠",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881050-20261210.htm"
+      },
+      {
+       "title": "貿發局料明年本港出口按年增長約10%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881035-20261210.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "美國眾議院通過臨時撥款法案避免政府停擺",
+     "analysis": "美國國會眾議院大比數通過了一項政府臨時撥款法案，為大部分政府開支提供資金至明年3月中旬，從而避免聯邦政府陷入部分停擺危機。然而，參眾兩院在整體撥款安排上仍存分歧，預料國會稍後將繼續商討更全面的綜合性法案。這有助維持美國政務運作的穩定，對環球金融市場帶來短期的穩定作用。",
+     "sources": [
+      {
+       "title": "美眾議院通過政府臨時撥款法案",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1880976-20261210.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日焦點落在香港正式跟隨美國加息，結束了一段相對低息的周期，對本地企業的借貸成本和市民的財務規劃帶來實質影響。同時，AI技術的雙面刃效應在本地浮現，一方面Meta的AI代理Muse正式推出帶動市場熱潮，另一方面黑客利用AI發動網絡攻擊的威脅迫在眉睫，促使政府與金融監管機構加緊呼籲中小企及銀行做好網絡安全防禦。在宏觀環境面對加息與資安挑戰的交織下，本地企業更需要在業務數碼化與風險管理之間取得平衡。",
+ "en_summary": "Hong Kong's major banks raised their prime interest rates following the US Fed's rate hike, impacting local borrowing costs. Meanwhile, Meta's AI agent Muse officially launched in Hong Kong, sparking high user interest alongside rising concerns from authorities over AI-driven cyber threats and data security.",
+ "date": "2026-12-10",
+ "model": "gemini-3.5-flash-lite"
+}
