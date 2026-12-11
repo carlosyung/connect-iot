@@ -1,0 +1,190 @@
+{
+ "title": "轉數快接通銀聯全球覆蓋 東涌線造假廉署拘14人",
+ "summary": "金管局轉數快將於下周一接通銀聯，支援全球逾40個地區掃碼支付；同時，東涌西站被揭發石屎柱未到頂造假，廉政公署拘捕總承建商14名員工。科技與AI方面，Meta旗下Muse AI在港台引發熱議與資安隱患，NVIDIA則擬改以「只租不賣」模式出租AI系統以符出口限制。",
+ "sections": [
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "轉數快下周一接通銀聯 支援全球40多地跨境掃碼支付",
+     "analysis": "金管局宣布轉數快（FPS）將於下星期一正式接通銀聯，用戶可直接使用參與銀行的手機應用程式，在香港及全球超過40個地區掃描商戶二維碼付款。此舉顯著拓寬了香港市民外出旅遊及跨境消費的電子支付場景，同時減低個人與商戶處理跨境交易的時間與成本。",
+     "sources": [
+      {
+       "title": "轉數快接通銀聯 金管局冀提高支付效率",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881205-20261211.htm"
+      },
+      {
+       "title": "轉數快下周一起可以進行本地及跨境掃碼支付",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRVcwR21QcmNFREZnS2tFSEg2aUpJQTlPSDNHUm9vOUJsREJ4dkdRU2ZXV1Nxb3Q0aGg2N1BnWWdZYXdQRjh1RWxmVlhvTkswV2N5Wm9wWFN5WEYwVXNNVVFfRGxKNVZJZDY2WHpJNGhMTkUzekhER095Vm8yNnduZjk2RzEtZUhxZVIzVmd1WVhOWE1XNTRZREFFZ0xXMi1xOFVTYlhONUdUUWU5eU5zTHRZdlpGeUx2UVFzRmwwbk9KN2JkSF9wQUFkYTNSVHNma1ZhQVdxVGQzLVZuV0NOQ1I5REJOUDlHeEFacjFEbENUOXVMeFY3MEVZVkg3Q0NlV1huQTRxZ2VmUDNjay0zdG04VEgtZlJtbmtZRDhHU01YMkd1ckN4Y3VMbEh0RGNyM0htOE1hQnpqUXRXMGplOG9DTl9mTEJZb1JkdnpUWmZuZ2tSendBM0VvbXJWeEprUDRnVTlmRlVYLXpRalEwQ0N4WWJodw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "聯交所倡廢除GEM規則 並入主板新增第十八D章",
+     "analysis": "聯交所發表諮詢文件，建議將GEM併入主板並新增第十八D章訂立中小企上市規定，同時廢除現行《GEM上市規則》，原有股份代號將獲保留。若方案落實，有助重新理順本港多層次股票市場架構，為具備成長潛力的中小型企業改善流動性及上市融資吸引力。",
+     "sources": [
+      {
+       "title": "聯交所建議將GEM併入主板 並新增第十八D章",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881197-20261211.htm"
+      }
+     ]
+    },
+    {
+     "headline": "恒指曾創年內新低 二手樓價按周跌0.59%",
+     "analysis": "港股恒指一度急跌逾530點兼創年內新低，全日收市跌197點報22227點；本港二手樓價指數CCL亦按周跌0.59%，創近7個月新低，八大指數再度齊跌。股樓同時承壓反映本地資產市場短期氣氛疲弱，投資者及市民對高息環境及宏觀經濟復甦步伐仍持審慎態度。",
+     "sources": [
+      {
+       "title": "本港二手樓價按周跌0.59% 創近7個月新低",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881182-20261211.htm"
+      },
+      {
+       "title": "恒指跌幅收窄至197點收市 重磅金融股受壓",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881184-20261211.htm"
+      },
+      {
+       "title": "港股跌幅一度擴大至逾500點 創今年新低",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tR3ZhY2VMN2sydDZFV1NRR2hvd01KN1o0TXVoall3dThVUXpoMWxTZ0pucWJLQUNIUkphSUNZLVU3R1g4RFhhUXVuS0VGR0xTVHJ0SGxrYlM0a1ZkZGk2S3BzODU0cTAzajZ4aThtcw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "東涌西站石屎柱「未到頂」造假 廉政公署拘捕14名工程人員",
+     "analysis": "港鐵東涌西站月台層被揭發部分石屎柱施工出現縫隙，有人疑用發泡膠及沙石填補並以虛假文件隱瞞，廉政公署隨後拘捕總承建商14名項目監督及地盤人員。事件再度敲響本地大型基建品質監管的警鐘，企業與監管機構或需進一步收緊外判監督及建築數碼驗收程序。",
+     "sources": [
+      {
+       "title": "廉署稱東涌西站石屎柱「未到頂」涉工序問題 未發現港鐵人員涉案",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881159-20261211.htm"
+      },
+      {
+       "title": "14 nabbed over substandard pillars at Tung Chung West",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881146-20261211.htm"
+      },
+      {
+       "title": "詐騙港鐵｜東涌線延線遭揭偷工減料廉署拘捕總承建商14名員工涉嫌工程造假、串謀使用虛假文件",
+       "source": "Yahoo 財經",
+       "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOT1lnVDczd21wLS1mUm9OSUM3a0NNZ1lZVEEtS1JnTXZzR0RvVzNIVkZ6ZURHUEpheXVPMk1hemdRR1BzamlnUHJtbXFqT0htLVdxa25pNDZYcEU3ZWFFQmNaN2Fab3B1Q19oc2xkcUw1NGJ6TkZ5OEZadUl0YnlaWFFYbkZ0NVFZRjNYMlhETkUxZFhKeU5ndldUdXI2VlFEZjIyYU5VaEZEOUFnSkpDenNSR0JudGpxeHJzZmhyNlJIRmxtTFBJWWhBaVdtYXpCcmpVNXZDZTlMQTdXdU5DX0NVbHlRbnFHS2w2ZzBGWW1jeUh6a24teklFQ1FIcHBnRDFzMWtkbC1oakx6cVlNNlkweGdZVm5KaklWRFhFTXU0SU5sSjJqWmFHSks1MEZTWVdjOFE1a0hxZVgtZWdUeFd5OFFNUE5Kc1pGTUc0aW50Z2IzN0xvLTc0eV9zZ0pRdW4yMGt5VWt3M1BBUVd2RUpMNkhyRUpmanJjMTEwTTBHMlItYmFMYlRLZC00cTFKRVdTMFBXSU82SVBfUHhNNThvZjIxVVRycEF0SHd1RGZfdmRBNWNkX0VHYXlFTjc3VllzU2xPVWpOdFQxOWlfeTVGODZTOTM5NFhoUWxpZE8zV3pldG5sWVc0RVlfUGRkOGpiTUNHaHBheGhJaDBlMnhJQkZQVmFXeGlPQWtrdWVDN0w0VGtvV3FEd2UxVks0U2IwWmpEdHltZXJrd2RvUEZZb21vNWpCMVp4Wk1CVnlnMDFUWkE?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "金管局租用西九龍環球匯53萬呎 明年起整合多區辦事處",
+     "analysis": "金管局落實租用西九龍環球匯第3座約53萬平方呎空間為期10年，計劃由明年下半年至2028年逐步整合現時分散全港的多個部門與附屬公司。大型機構整合同時騰出中環總部空間擴充，展示大型金融機構透過長租重組辦公資源以提高營運效益的趨勢。",
+     "sources": [
+      {
+       "title": "金管局整合多區辦事處 明年開始遷入環球匯 涉及約53萬呎空間",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881188-20261211.htm"
+      }
+     ]
+    },
+    {
+     "headline": "瑪麗醫院新臨床大樓升降機獲批復用 預計下月起分階段遷入服務",
+     "analysis": "瑪麗醫院新臨床大樓28部升降機完成執修及多輪模擬測試，機電署已批出復用證，建築署計劃本月底前正式交付大樓，臨床服務料於明年1月分階段進駐。新設施投入服務將紓緩港島西聯網醫療負擔，並提升病患救治效率。",
+     "sources": [
+      {
+       "title": "QMH to move clinical service to new block starting Jan",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881190-20261211.htm"
+      },
+      {
+       "title": "機電署批出瑪麗新大樓升降機復用證 臨床服務料下月起分階段遷入",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881183-20261211.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "Meta個人AI助理Muse登陸港台 山寨App與帳號風險引發關注",
+     "analysis": "Meta個人化AI助理Muse正式開放港台市場後引發使用熱潮，但市場隨即出現山寨應用程式意圖盜取用戶密碼，更有部分使用者反映出現頻繁改密碼或帳號被鎖情況。本地企業及市民在引進與試用各類新型AI代理工具時，必須強化數碼身份認證與帳戶安全防護。",
+     "sources": [
+      {
+       "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+       "source": "BBC",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5"
+      },
+      {
+       "title": "假冒Meta Muse AI山寨App攻陷香港 專家揭「戶口認證」偷密碼陷阱｜數碼生活",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNazM2cW1NTmNDSmVNM05LYnVaaVJRU1pGNWRYYXc4bGRVejhqelEtRUxtc3JOaDlPdWgtUUt1QUV0bFVHS3NkUHdnMm9PNWpWQWtIWnl6RHVOQm5IVXMwbU0yZTV1OXBDeW0yRFJNejRuYjdwZWVpelJxdnJwbEd2aVM4UTcxMWgyc3FzNVJjTWVSWjZkb2plclBtZTdJeDJ0ZnlVSHJycmVKZUhYM05mLXh5VWxmWkZ1TmxmMHc1QWYyejRBZGp3V3RlQ3VEQ1lXS1hJeExkbkhVZWQtVk1ROGc2SlZtcUZVRGowWHc3Q1RwZ2FVUER0YWZIeDNFeGttSTZpbnNEUDBJMlpET3E2b1dQbk1vZEhYX2FXOUNRWTJGYXN0YmRGUDlqQkpYX1A4VFc2eFRnLVZ0bW4yVEtrN0xBTS1mUWVfemc5X0FjRDhvV2Fsa2ZzckJzclFubXh1RGNRdThaWV9rMVphcU9jRDFCRnNMeU9ha01RU2J3?oc=5"
+      },
+      {
+       "title": "Muse 傳災情 網友稱用後一天改 4 次密碼 IG、FB 遭鎖帳",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/11/meta-muse-taiwan-account-lockout-password-resets/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=meta-muse-taiwan-account-lockout-password-resets"
+      },
+      {
+       "title": "淘寶現「手搓」token服務 300億Muse token只需16人仔",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/11/taobao-meta-muse-invite-token-service/ai/?utm_source=rss&utm_medium=rss&utm_campaign=taobao-meta-muse-invite-token-service"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic上調AI失控與自動化研發風險評級",
+     "analysis": "人工智能前沿研究機構Anthropic正式上調對AI失控及自動化研發的風險評級，警惕模型在自主代碼生成與複雜決策中可能引發的安全邊界突破。此舉反映頂尖AI企業在加速模型能力迭代的同時，正逐步收緊內部安全紅線與模型對齊監管。",
+     "sources": [
+      {
+       "title": "【危機升級？】Anthropic上調AI失控及自動化研發風險評級",
+       "source": "Now 新聞",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zM25aN3UtemVTOTE0THlWa2RkeC03cmlGdFdqMkhOSUExdm1kamlfT1FnV2dQX1FLX1VTYXVXTTYwMlBYbC1YWWxkMjI2Mzc2b1NRT0RkNER5cnRLa1h2LVpnM295a3BVS25HQjJR?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "NVIDIA擬推「只租不賣」AI系統模式 應對美國出口限制監管",
+     "analysis": "NVIDIA行政總裁黃仁勳向美國國會提出方案，建議未來向地區雲端商以出租方式提供整套整合式AI系統而非直接出售晶片，並維持設備所有權及實施終端用戶核查。該策略若推行，將直接重構全球算力租賃與雲端市場生態，亦可能提高中港科技企業採購高端算力的門檻與合規成本。",
+     "sources": [
+      {
+       "title": "黃仁勳：NVIDIA 改「只租不賣」 向地區雲端商出租 AI 系統防轉運中國",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/11/nvidia-vera-rubin-lease-china-chip-diversion/ai/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-vera-rubin-lease-china-chip-diversion"
+      }
+     ]
+    },
+    {
+     "headline": "六國移民系統爆安全漏洞 知名政要及旅客護照資料疑外洩",
+     "analysis": "網絡安全研究員發現斐濟、加納等六個國家的移民系統存在漏洞，導致包括法國總統馬克龍、英國哈利王子等多國人士的護照及簽證資料被獲取。跨境資料傳輸及外判政府系統的安全性再度受質疑，促使國際機構重新評估敏感個資管理及物聯網終端防護標準。",
+     "sources": [
+      {
+       "title": "馬克龍與哈利王子等國際知名人士的護照及簽證申請資料疑外洩",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881198-20261211.htm"
+      },
+      {
+       "title": "Compromising Global Passport, Visa and Immigration Systems",
+       "source": "Hacker News",
+       "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日焦點貫穿金融基礎設施升級與重大基建管理隱患。轉數快接通銀聯標誌著本港金融科技跨境互聯邁入新階段，大幅改善市民及商戶支付效率；然而，東涌線工程造假被廉署拘捕14人，再次暴露出工程外判監管與合規治理的漏洞。在科技層面，Meta Muse爆紅隨之帶來的網絡詐騙風險，以及NVIDIA擬改向雲端商「只租不賣」算力系統，均凸顯技術普及背後伴隨的法規與網絡安全挑戰，企業在推展數碼化之際必須將內控及合規置於首位。",
+ "en_summary": "Hong Kong's Faster Payment System (FPS) will integrate with UnionPay next Monday to support cross-border QR code payments across more than 40 territories, while the ICAC arrested 14 contractors over substandard concrete pillars in the Tung Chung West station extension. On the tech front, the launch of Meta's Muse AI agent in Hong Kong and Taiwan triggered cyber hygiene alerts over fake apps, and NVIDIA proposed a lease-only AI model to comply with export controls.",
+ "date": "2026-12-11",
+ "model": "gemini-3.8-flash"
+}
