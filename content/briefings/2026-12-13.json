@@ -1,0 +1,208 @@
+{
+ "title": "2026年12月13日重點新聞簡報",
+ "summary": "香港展開新一年度財政預算案公眾諮詢，河套學研壹號預計明年初投入營運；近六百家香港企業申請免費AI保安掃描，同時實惠第三方系統爆出逾百萬會員資料外洩風險。國際方面，二十國集團領導人峰會即將在邁阿密登場，加拿大與印度則落實重大雙邊貿易協定。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "新年度財政預算案展開公眾諮詢 陳茂波指確保施政措施獲資源配合",
+     "analysis": "財政司司長陳茂波宣布新一年度《財政預算案》即日起展開公眾諮詢，並定於明年2月24日發表。他強調當局在編製預算時，會確保《香港第一個五年規劃》和《施政報告》的政策獲得相應資源，同時兼顧醫療、教育及外圍經濟風險。這項諮詢關乎市民生活福利及本地基建投資，是各界向政府反映財政資源分配訴求的重要時機。",
+     "sources": [
+      {
+       "title": "FS vows financial support for blueprint policies",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881349-20261213.htm"
+      },
+      {
+       "title": "財政預算案今日起展開公眾諮詢 陳茂波期待公眾發表意見",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881339-20261213.htm"
+      },
+      {
+       "title": "預算案諮詢展開 陳茂波稱確保五年規劃及施政報告政策獲相應資源",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881337-20261213.htm"
+      }
+     ]
+    },
+    {
+     "headline": "河套學研壹號明年初營運 孫東指不排除載荷專家黎家盈明年返港",
+     "analysis": "創新科技及工業局局長孫東表示，河套香港園區一號大樓「河套學研壹號」出租率已逾九成，預計明年初正式投入營運；同時指出順利完成任務的香港載荷專家黎家盈正接受醫學觀察，不排除明年返港。河套設施逐步啟用標誌著深港創科合作進入收成期，有助吸引更多先進科研機構落戶，推進本地創科生態發展。",
+     "sources": [
+      {
+       "title": "More space missions for HKers in future: tech chief",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881352-20261213.htm"
+      },
+      {
+       "title": "孫東：不排除明年黎家盈返港 特區政府會積極配合國家安排",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881351-20261213.htm"
+      },
+      {
+       "title": "孫東：「河套學研壹號」出租率逾九成 計劃明年初正式投入營運",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881328-20261213.htm"
+      }
+     ]
+    },
+    {
+     "headline": "長沙灣道地盤工業意外 兩名工人墮深坑釀一死一傷",
+     "analysis": "長沙灣道一個建築地盤發生嚴重工業意外，兩名工人懷疑跌入約5米深的坑內，消防出動85人到場救援，其中一名六旬工人證實不治，另一名工人清醒送院。勞工處正調查事故原因。事件再次敲響本地建造業職業安全的警鐘，建造業界與承辦商需檢視深坑作業的防護措施，保障前線工人的生命安全。",
+     "sources": [
+      {
+       "title": "勞工處正調查長沙灣道工業意外原因 消防曾派85人到場拯救",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881347-20261213.htm"
+      },
+      {
+       "title": "One dead, one rescued after construction accident",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881343-20261213.htm"
+      },
+      {
+       "title": "長沙灣道地盤工業意外 其中一人證實死亡",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881338-20261213.htm"
+      },
+      {
+       "title": "長沙灣道地盤工業意外兩名工人被救出 一人昏迷一人清醒",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881336-20261213.htm"
+      },
+      {
+       "title": "長沙灣道地盤工業意外一名工人被救出 送院時清醒",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881330-20261213.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "網絡攻擊頻繁 近六百家香港企業申請政府免費AI保安掃描",
+     "analysis": "因應近期多宗網絡攻擊事件，創新科技及工業局局長孫東表示政府系統安全可控，並透露已有約600家企業申請政府提供的免費AI保安掃描服務，同時香港互聯網註冊管理公司（HKIRC）亦將推出即時網絡威脅警報。面對黑客攻擊日益複雜，引入AI自動化檢測能協助本地中小企排查漏洞，降低商業數據遭入侵勒索的營運風險。",
+     "sources": [
+      {
+       "title": "HKIRC to launch real-time cyber threat alerts",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm"
+      },
+      {
+       "title": "網安事故頻現 近600企業申請政府免費AI保安掃描",
+       "source": "堅料網",
+       "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPYnlmQ1haV2txenZnVlRmNDdVelVQUlowcWFMcGI1RlVsS2ZlRzN5bFpjQ25kcGdpcG1pbmtuRGpITXVobW50d042SDBLam9kS1pTU2NQeHJsT1FnRlhzMjNGUmJ3MVVScllya21kWkhXLWM3RW9NemlnWloxV3R3RUs0TDFkSmNxSS1Kc2xZMlY3b2ZsR3hFcnhtTUZ0OUcwYk56Q0JWb2ZQMGhyUlUtLWdOR3kxdG5aYUJpbnEwOUJjTC1kZ1ZialpCVmlzUHQ4dlNYU1lLMS0yamNQMGk3VGQ1ZGJjS3dtNE94YV9kbXlqSzdBSHd5MHVKVk5GaUpHaTZYX3B2aGw3M3dLYXRTMXRYaWZzLWhHb0ZGaHpBV19fOHNrd2lST0ItTkZVZE1ETjVrNmwtb0RSRFJtWDlwV0RpaV9HdnNhSWh3SFhnVzFRWDJsNVd2UEVKRjUwUUtaa1drcnJhWHUtY3c2cFNSM3dPNkRiM2pkeUF3QV90UmFXY1hyVXA0V1pCT0ZqNTJ2X2VLQng5YUo2OTlLU2hINEpCaG9ZaU5zeE9VNVlvemZHUFZWQ1dYdGlOSU95UzJqY3RPWGJYWHpISXdvWnR1MWdqcmc2UDZxRWhvYXBwTmpobHpMd2FkcXhveG4zc3pxSWhLclhBeVpCcWdNcVZFSk5UMEk5OGFlcUVRN3hRVnVzMVlqWTIwYV9tdXlPdnBNbkJqZHdLLUY?oc=5"
+      },
+      {
+       "title": "近日網絡攻擊頻繁 孫東：政府還算安全可控但不可大意",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPTHl2X05IbnRkME9Venh6NmtERlN1d3M4TUh6SGtnV3czWkJNM1BaUHZSTlp4VnJNc1FRRU1mSjFRMzcwc29tdUVVLWhfV3ZEMS02OC12U2dUVTl5S2VaRTU5Y3pEMjV2N3ZkYVpma3oxWDAyQVNhNUhUVmltdTFoQ2hGcWI3TDFzWHRuNVhfdWhMV0lMSHFSLTZIUHQ1ZkhWMnFtS1Fka0xLVy1YVTcwOWI0TEVlV2UzSmxIMHVuNzllY1pLcC1iSG9yajVUYWpGUHlKbFlPM3RxcTNIRExfZlNIay1EUmptZXVqRVhTN1dFTUVBcVpmV3ZmQlNGOG9McGVXenRBeVQ2b3RILVFEZEpsUHBsU0JXWm56TXFrSFQxQkFldnR1eVFpeHdBSGZuaU5oVWZPbGlOc1FwYmpJdERzUndoR2w2WTV6blRpY1MxS3ZvQ1VaSVVZZTlUNmxWbDR5X1JnUGd4UQ?oc=5"
+      },
+      {
+       "title": "網安事故頻發，香港近600企業申請AI保安掃描",
+       "source": "www.hkcna.hk",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pZEpMWXJXSV9lZjMxcUVaaDJEenFjN0twaGNnX3BIQlQxN3dKZlRrMVgtcUNLNWJxOXUyZHZrUjhOZkxvNFJudHA5dGF2M2hOWmNsX0NEbkZZMGFLMTVFS01fOTVwRkdDZUY0YVprcw?oc=5"
+      },
+      {
+       "title": "孫東稱約600企業申請AI掃描計劃 政府要求各部門建加密清單",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uMExReG5SM2ZDcmU1WDFhbHM2MGlrNGtpZ1UyUFBtTkpZdEdyN1gzTjJIdUxzT3dpdWd6MlVUVW1BWU92MWdUYzdxcWVCcThBZ1RFaDRpWkZYWVlvY1luUUU3TzJnTzZLVk9DampUSQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI夥拍馬自達利用多Agent協作 模擬降低車輛空氣阻力逾9%",
+     "analysis": "OpenAI公開與日本車廠馬自達（Mazda）的合作成果，雙方透過4個各具4名Agent的AI團隊互相協作，成功在電腦模擬中讓2017年款CX-5車型的空氣阻力降低9.3%。此案例展示了生成式AI與多智能體協同在複雜工程設計中的潛力，為包括香港科研人員在內的工業界提供了將LLM應用於實體製造與流體力學優化的新範例。",
+     "sources": [
+      {
+       "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3%",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/13/openai-mazda-ai-car-design/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=openai-mazda-ai-car-design"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "實惠第三方平台疑遭黑客入侵 私隱署指近134萬會員資料或受影響",
+     "analysis": "連鎖家品店實惠的第三方供應商平台懷疑遭黑客入侵，個人資料私隱專員公署接獲通報，初步估計有近134萬名會員資料可能受影響，涉及帳戶資料及購物紀錄等。這宗事故反映企業對外判供應商的資訊保安管治存在潛在漏洞，香港消費者及企業須提高防範釣魚詐騙的意識，並檢視供應鏈資安防護架構。",
+     "sources": [
+      {
+       "title": "Pricerite and AXA hit in latest data-breach attacks",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm"
+      },
+      {
+       "title": "實惠第三方平台疑遭入侵 私隱署指近 134 萬會員資料或受影響",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/12/pricerite-two-data-breach-reports-member-details/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=pricerite-two-data-breach-reports-member-details"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "加拿大與印度完成全面經濟夥伴談判 逾九成半商品將獲免減關稅",
+     "analysis": "加拿大總理卡尼與到訪的印度總理莫迪共同宣布，兩國已完成《全面經濟伙伴關係協定》談判，落實後將取消或削減超過95%貿易商品的關稅與非關稅壁壘，預計2030年雙邊貿易額將達約486億美元。兩大經濟體在科技、食品安全及國防合作上取得進展，將重塑印太地區的貿易供應鏈格局，值得從事轉口貿易的香港企業關注。",
+     "sources": [
+      {
+       "title": "加拿大與印度完成全面經濟伙伴關係協定談判",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881348-20261213.htm"
+      },
+      {
+       "title": "加拿大與印度達成貿易協議 逾95%雙邊貿易獲減免關稅",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881323-20261213.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "二十國集團峰會邁阿密揭幕 中美互動受矚目普京視像出席",
+     "analysis": "二十國集團（G20）領導人峰會在美國邁阿密舉行，國家主席習近平赴美出席並將與美國總統特朗普舉行雙邊會談，而俄羅斯總統普京則會以視像形式參與。峰會預料涵蓋貿易、稀土、能源及烏克蘭戰事等全球核心議題。在全球地緣政治與貿易局勢複雜的背景下，兩大經濟體元首的互動走向，將對國際金融市場及亞太供應鏈產生深遠影響。",
+     "sources": [
+      {
+       "title": "特朗普稱普京將以視像方式出席二十國集團領導人峰會",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881346-20261213.htm"
+      },
+      {
+       "title": "謝鋒稱習近平年內二度訪美實現中美關係歷史性「大年」圓滿收官",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881344-20261213.htm"
+      },
+      {
+       "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+       "source": "BBC",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95VlA0NTdsNlVZQnM4dEdzaFNyWExqRUdmZUtkN2VUWjlDM0tEMld1em1GT1BwVWE1SGxMV2FGUTJPdjFObFgtckpDY2dfYVIzVG0zcUkwWE1pUjBFTmI2Q0ZQeC1pM2PSAWxBVV95cUxQX2tnU2hZTmd4c2xJcUJsWXgtUk1mWHFQU0JmVWRCYjB0VWFfc0J2VzBEemdkYzdseFIxcXpFQjRRTk9FbDFkbU9ueVp3ZzEwb3JEeDMybEVHaXZkR1Uwck9hUnB4dS1aTDlsYmY?oc=5"
+      },
+      {
+       "title": "白宮：特朗普周二與習近平晚宴 雙邊會談議題將涵蓋稀土",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jYmxZSUl4VHZGcFdPTnNjTDdfLXRYSkZmel9jM1hwSFliQjBFNjJyUktSb2JZbnlDSTNnR3VzbVYzUjJTZzdTaHl4LUFGT2dBcWh3SW9LNlVwR3RrdDRBbjRWOTM2dDYwOWpsREpUUQ?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日焦點聚焦於香港本地政策推進與科技安全挑戰。財政預算案諮詢展開與河套園區進展，顯示出特區政府在推動經濟轉型及科技基建上的持續布局。然而，實惠會員資料外洩危機與頻繁的網絡攻擊，反映出企業在供應鏈資安層面的脆弱性，善用AI保安工具進行防禦已刻不容緩。與此同時，中美於G20峰會的再次互動及跨國經貿協定的推進，突顯外部地緣政治與全球貿易動態持續演變，企業在布局未來時需靈活應對外圍風險。",
+ "en_summary": "Hong Kong has launched public consultations for its 2027-28 Budget, while the first building in the San Tin Technopole's Loop area prepares to commence operations early next year. On the technology front, nearly 600 local businesses have sought government-sponsored AI security scans amid severe supply chain cyber incidents affecting over a million retail users. Globally, leaders converge for the G20 summit in Miami, and Canada and India have finalized a landmark bilateral trade pact.",
+ "date": "2026-12-13",
+ "model": "gemini-3.8-flash"
+}
