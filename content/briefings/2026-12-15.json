@@ -1,0 +1,182 @@
+{
+ "title": "今日重點：本地網絡保安受壓與國際峰會焦點",
+ "summary": "香港多個機構接連遭受網絡安全事故，當局已要求業界加強防禦；同時，習近平出席在美國邁阿密舉行的G20峰會，與多國領導人探討全球經濟合作。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "多間機構接連發生資料保安事故",
+     "analysis": "香港作曲家及作詞家協會（CASH）、朗廷酒店集團及校園平台eClass近期先後發生網絡安全或資料外洩事故，涉及個人資料存取風險。證監會已向業界發出通函，要求一旦發生資料外洩必須立即報告，當局亦呼籲公眾提升保安意識，嚴防詐騙。",
+     "sources": [
+      {
+       "title": "香港作曲家及作詞家協會稱部分停用會員個人資料或涉資料保安事故",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881671-20261215.htm"
+      },
+      {
+       "title": "eClass暫定本周五恢復服務 事故涉及約50間學校",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881665-20261215.htm"
+      },
+      {
+       "title": "eClass系統遭受惡意網絡攻擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881646-20261215.htm"
+      },
+      {
+       "title": "Warner Cheuk calls for better cybersecurity awareness",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881615-20261215.htm"
+      },
+      {
+       "title": "eClass system goes offline after 'malicious attack'",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"
+      },
+      {
+       "title": "eClass遭惡意網絡攻擊 消息指最快周五恢復 學校續用紙本點名",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQclJwWktuUEY4TEJLNDVfQ0NmNlFyN1ZHZFZvX3l5bV9GQkYwZWRYT2lZZmRtSG9VQ0tCa3p0RlVTZmZoSXYtekZ5VmdBQWZlbWR0LVJIaXV0ZGVBVlRXTV8wdVFsLU5ZSkV2NGQxWUdTd3NBSXA1UDlPcl80RUlVeHA4MHRCVXVTQWhQeV9SSHBHU2NBMERCWlZPNW5xa202X0paQzg3V1RDMmdQS3dGV3hPMFlBYUh5RWZOYWs0VHp6WTBlU1lOM1pENEhFX2hsVGU3ejZ2Sk15Q1ZFY1NZcDhpbjR3VkxkYWYxRnJXNGJ1c2ZCRWQ4bmxDdkwxTVBPS1NzNWVkRTRzN3NrWjczcnlnYUlXWUJBZ2FnU1hUNm04cmxIWlFpbjJ6RmpXczUtN2VEUWpOQVpyM1JDd1lDLVZwbGYyWU5IdmFuVHNxU3gzcDR1Xy01dm1kQkFVSi16ZkN6a2FnWk8zVGhSQlNDbWRHWnpvOTVsbm5sN0RUeXl2M09QbVRsYWUwSTZ5ekZwdjBjWTVJV0ZXVzRCTVdiZnRhM1JzZ1AtRzNKdQ?oc=5"
+      },
+      {
+       "title": "CASH 舊會員網站疑涉資料保安事故 籲會員慎防可疑來電",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/15/cash-former-member-site-data-security-incident/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=cash-former-member-site-data-security-incident"
+      },
+      {
+       "title": "朗廷酒店集團訂房資料遭擅取 遇可疑 WhatsApp 勿點連結",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/15/langham-shiji-reviewpro-booking-data-whatsapp-scam/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=langham-shiji-reviewpro-booking-data-whatsapp-scam"
+      }
+     ]
+    },
+    {
+     "headline": "香港國際機場獲選全球最佳機場",
+     "analysis": "香港國際機場在第33屆「世界旅遊獎」中獲選為2026年「全球最佳機場」，並蟬聯「全球最佳顧客體驗機場」。此項殊榮是對機場在提升營運效率及優質服務方面的認可，有助鞏固香港作為國際航空樞紐的地位。",
+     "sources": [
+      {
+       "title": "香港機場於世界旅遊獎獲選全球最佳機場 機管局稱充分肯定努力",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881672-20261215.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "港大研發 AI 讀寫障礙支援系統",
+     "analysis": "香港大學研發全港首個 AI 雙語讀寫障礙支援系統「I-DID」，成功取得美港專利。該系統旨在幫助學童發掘潛能，體現了人工智能在本地教育科研領域的實際應用價值。",
+     "sources": [
+      {
+       "title": "港大研發全港首個AI雙語讀寫障礙支援系統「I-DID」 獲美港專利助學童發掘潛能- 教育科研",
+       "source": "香港文匯報",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTk11Y3Z2SE5HZU1LeXFQRjk3Y3RoU3laVk9oQkFNcndYRENua0oyUXlyUU5UNHJOdzFFbDlVajlyLWlzRmxLZUNlRHpld3kyZXkyTGs0SFZjNGctQ0VpZzVmNnZ2V0Z0MXI4LWFxeVdEdmJnTTVN?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "港交所推數碼港元結算方案",
+     "analysis": "港交所與金管局推出「數碼港元」支付方案，讓結算參與者在衍生產品收市後交易時段存入預繳按金。此舉能提升結算效率與流動性管理，標誌着金融基礎設施在數碼貨幣應用的進一步成熟。",
+     "sources": [
+      {
+       "title": "港交所與金管局推出衍生品收市後交易時段數碼支付方案",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881631-20261215.htm"
+      },
+      {
+       "title": "香港交易所推數碼港元支付 收市後可交衍生產品按金",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/15/hkex-digital-hkd-after-hours-derivatives-margin/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=hkex-digital-hkd-after-hours-derivatives-margin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "在港初創企業數目創歷史新高",
+     "analysis": "政府最新調查顯示，香港初創企業數目增至5654間，在金融科技及電腦技術領域增長最顯著。這反映出在政府推動下，香港作為區域創科樞紐的吸引力依然強勁。",
+     "sources": [
+      {
+       "title": "香港初創企業數目創新高 當局稱反映香港作為創科樞紐吸引力續增",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881637-20261215.htm"
+      }
+     ]
+    },
+    {
+     "headline": "保濟元和公開發售超額認購",
+     "analysis": "知名中成藥品牌保濟元和公布招股結果，公開發售部分超額認購逾3007倍，顯示投資者對此類本地成熟品牌及消費概念股的需求殷切。",
+     "sources": [
+      {
+       "title": "保濟元和公開發售超額認購逾3007倍 一手中籤率1%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881669-20261215.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "習近平出席美國G20峰會強調互利合作",
+     "analysis": "國家主席習近平在美國邁阿密出席二十國集團領導人峰會，並分別會見英、法領導人。習近平強調保護主義無法提升競爭力，主張透過協商擴大經貿合作，為全球經濟治理提供中國方案。",
+     "sources": [
+      {
+       "title": "習近平將出席二十國集團領導人第二十一次峰會第二階段會議",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881670-20261215.htm"
+      },
+      {
+       "title": "G20峰會揭幕 習近平：保護主義保護不出競爭力",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881645-20261215.htm"
+      },
+      {
+       "title": "習近平於美國出席G20歡迎晚宴",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881647-20261215.htm"
+      },
+      {
+       "title": "習近平與英法領袖會面 推動中歐經貿關係做大合作蛋糕",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881644-20261215.htm"
+      },
+      {
+       "title": "習近平稱G20集團成員應展現擔當 指十五五良好開局提供機遇",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881638-20261215.htm"
+      },
+      {
+       "title": "特朗普為G20峰會領袖舉行歡迎晚宴",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881610-20261215.htm"
+      },
+      {
+       "title": "習近平：願同法方秉持獨立自由、互利共贏「中法精神」",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881560-20261215.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "近日香港網絡安全警號頻響，從教育平台到旅遊業供應商皆受衝擊，促使監管機構提高應對要求，企業需視網絡防禦為營運核心項目。與此同時，儘管面對地緣政治挑戰，香港在初創生態及金融科技基建方面仍展現強韌活力，尤其是港交所推行數碼港元支付，為國際金融中心數碼化轉型奠定基石。隨着國家推動十五五規劃及大灣區進一步融合，香港作為連接中外及「走出去」平台的角色將愈顯關鍵。",
+ "en_summary": "Hong Kong faces a wave of cybersecurity incidents, prompting tighter regulatory scrutiny for businesses. Meanwhile, President Xi Jinping attended the G20 summit in Miami to advocate for trade cooperation. Locally, Hong Kong airport's world-class status and record-breaking startup figures highlight the city's ongoing economic resilience.",
+ "date": "2026-12-16",
+ "model": "gemini-3.1-flash-lite"
+}
