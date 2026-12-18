@@ -1,0 +1,161 @@
+{
+ "title": "今日重點：網絡安全備受關注 港府推防禦計劃",
+ "summary": "本港多個機構近期遭網絡攻擊，政府宣佈明年推出網絡安全防禦計劃；同時，美國晶片出口管制與AI監管議題持續牽動全球科技市場，美股則顯著造好。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "藍十字保險系統受網絡攻擊 醫管局錄得大量針對性攻擊",
+     "analysis": "藍十字保險電腦系統遭受網絡攻擊，電子平台及應用程式暫停服務，暫未發現客戶資料外洩。醫管局及樹仁大學等機構近期亦頻遭黑客入侵或針對性攻擊，凸顯本地企業及公營機構的網絡安全防護刻不容緩。政府將於明年上半年推出「網絡安全防禦計劃」並建立威脅情報共享機制，有助提升香港整體業界的防禦韌性。",
+     "sources": [
+      {
+       "title": "藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm"
+      },
+      {
+       "title": "Evening News on TV32 - Dec 17",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1881936-20261217.htm"
+      },
+      {
+       "title": "李夏茵：醫管局會盡力鞏固網絡安全 並加強內部員工培訓",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881928-20261217.htm"
+      },
+      {
+       "title": "政府明年上半年推「網絡安全防禦計劃」 建立威脅情報共享機制",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881921-20261217.htm"
+      }
+     ]
+    },
+    {
+     "headline": "任志剛倡擴大內地投資者機制 港機場首11個月客運量達6000萬",
+     "analysis": "金管局首任總裁任志剛建議制定機制讓大部分股票可用人民幣買賣，並擴大南向通容量，以進一步鞏固香港國際金融中心地位。另一方面，香港國際機場今年首11個月客運量達6000萬人次，按年上升8.7%，顯示本港航空交通及旅遊業持續復甦。這些動態對香港的整體經濟動能及金融市場發展具有正面意義。",
+     "sources": [
+      {
+       "title": "任志剛建議制定機制讓大部分股票可用人民幣買賣",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881988-20261218.htm"
+      },
+      {
+       "title": "本港機場首11個月客運量達6000萬人次 按年升8.7%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881945-20261217.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "美國商務部長撐黃仁勳 未來擬強制晶片加入遠端鎖死功能",
+     "analysis": "美國商務部長盧特尼克在參議院聽證會上力挺Nvidia行政總裁黃仁勳，並透露晶片走私相關涉案人員將面臨起訴。他同時提出要求晶片製造商在受出口管制的晶片中加入軟件，以便在晶片流入違禁地點時能遠端「磚化」鎖死。這項政策若落實，將對全球AI晶片供應鏈及相關企業的合規成本帶來深遠影響。",
+     "sources": [
+      {
+       "title": "美國商務部長稱黃樂很快面臨起訴 司法部稱不掌握有關消息",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881974-20261218.htm"
+      },
+      {
+       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+      },
+      {
+       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      },
+      {
+       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+      }
+     ]
+    },
+    {
+     "headline": "歐盟向TikTok罰款19.1億歐元  Mistral推兩款開源模型",
+     "analysis": "歐盟以未能保護兒童免受令人上癮設計影響為由，向TikTok開出破紀錄的19.1億歐元罰款，並要求修改無限滾動等功能。同時，法國AI初創Mistral發布兩款全新的高效開源模型，意在挑戰中國在開源AI領域的地位。這些發展反映全球對社交平台演算法的監管正日益收緊，同時開源AI市場競爭亦在加劇。",
+     "sources": [
+      {
+       "title": "歐盟以令人上癮設計為由罰款TikTok 19.1億歐元",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881953-20261217.htm"
+      },
+      {
+       "title": "Mistral 5 Nano and Flash",
+       "source": "Hacker News",
+       "link": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+       "title": "Mistral takes aim at China’s open AI dominance with two new models",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "美光業績勝預期但受出口管制拖累 1Password爆出自動填表漏洞",
+     "analysis": "美光科技上季盈利按年大增8倍，但預警出口管制及中國需求疲軟壓抑未來需求，拖累股價盤後下跌。此外，熱門密碼管理工具1Password被揭發自動填表功能曾洩漏用戶名稱、電郵及部分卡號資料，資安風險引發關注。這些科技企業的最新動態提醒業界，在追求業務增長的同時必須嚴格把關數據安全與合規風險。",
+     "sources": [
+      {
+       "title": "美光業績勝預期 稱出口管制等抑制需求 股價盤後跌8%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881985-20261218.htm"
+      },
+      {
+       "title": "1Password autofill leaked name, email and partial card numbers",
+       "source": "Hacker News",
+       "link": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "美股連升兩日納指急升逾4% 日本通脹升溫日股重上6萬點",
+     "analysis": "美股顯著造好並連升兩日，科技股強勢帶動納指急升逾4%，恐慌指數VIX跌至一星期低位。在日本方面，11月核心CPI按年升2.6%創一年新高，鞏固日本央行加息理由，東京股市初段則升逾490點重上6萬點。環球金融市場波動之際，投資者正密切評估各地央行政策走向對資產配置的影響。",
+     "sources": [
+      {
+       "title": "日本11月核心CPI按年升2.6% 創1年新高",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881990-20261218.htm"
+      },
+      {
+       "title": "日股初段升逾490點 重上6萬點",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881986-20261218.htm"
+      },
+      {
+       "title": "美元指數回軟 英倫銀行意外維持利率不變 英鎊表現波動",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881975-20261218.htm"
+      },
+      {
+       "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1881970-20261218.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日焦點集中在網絡安全防禦、AI地緣政治監管及環球金融市場動向上。本港多宗網絡攻擊事件敲響警號，促使政府與企業加速推動防禦計劃與AI資安應用，以應對日益複雜的網路威脅。同時，美國對AI晶片走私的打擊及遠端鎖死構想，將對全球科技產業鏈產生深遠影響。香港企業與市民宜密切留意相關資安風險與環球經濟變局，靈活調整應對策略。",
+ "en_summary": "Hong Kong's upcoming cybersecurity defense plan highlights local readiness against rising digital threats, while US regulatory debates over AI chip smuggling and EU penalties on TikTok shape global tech trends. Meanwhile, Wall Street rallied strongly, and Japan's core inflation hit a one-year high.",
+ "date": "2026-12-18",
+ "model": "gemini-3.5-flash-lite"
+}
