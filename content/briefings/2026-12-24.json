@@ -1,0 +1,195 @@
+{
+ "title": "中美延長貿易休戰期 假期網騙防範升級",
+ "summary": "中美雙方同意將貿易休戰期延長六個月，關稅維持不變至明年7月；美國科技巨頭Tesla交付首輛無方向盤Cybercab。本港方面，聖誕假期網購騙案及網絡攻擊風險升溫，政府亦擬修例牌照規管夾公仔機。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "聖誕假期網購詐騙風險上升 網絡保安中心籲企業加強防護",
+     "analysis": "私隱專員公署近兩月接獲逾百宗精準詐騙投訴，涉款最高逾150萬元，網絡安全事故協調中心亦提醒機構慎防長假期間的網絡攻擊。騙徒往往利用機構外洩的個人資料制定退款劇本，市民在假期網購時須提高警惕，企業亦應維持全天候網絡監控。",
+     "sources": [
+      {
+       "title": "專家憂聖誕新年期間網購增加騙徒趁機行騙 籲市民勿誤信",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882685-20261224.htm"
+      },
+      {
+       "title": "香港網絡安全事故協調中心籲企業及機構慎防長假期間的網絡攻擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882628-20261223.htm"
+      }
+     ]
+    },
+    {
+     "headline": "政府擬修例規管夾公仔機等有獎遊戲 設18個月適應期",
+     "analysis": "港府提出將夾公仔機及彈珠機等涉博彩元素的遊戲納入牌照規管，商戶須申領公眾娛樂場所牌照及有獎娛樂遊戲牌照，草案下月提交立法會。當局將簡化申請程序並設立18個月行政適應期，有助釐清市面遊戲店的法規要求，保障消費者權益。",
+     "sources": [
+      {
+       "title": "政府將修例規管夾公仔機等遊戲 設18個月行政適應期",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882624-20261223.htm"
+      }
+     ]
+    },
+    {
+     "headline": "入境處擴展自助證件站服務 年滿11歲可自助換領身份證",
+     "analysis": "入境處宣布由明日起擴展自助服務站功能，涵蓋年滿11歲合資格人士換領永久性居民身份證及遺失補領等手續。這項措施進一步提升政府電子政務效率，節省市民現場排隊輪候時間。",
+     "sources": [
+      {
+       "title": "入境處擴展自助申請及領取香港身份證及旅行證件服務",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882626-20261223.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "中美同意延長貿易休戰期六個月 關稅維持至明年7月",
+     "analysis": "美國總統特朗普與財長貝森特確認美中達成共識，將貿易休戰期延長六個月至明年7月10日，關稅水平暫不升級；中國商務部則發表報告批評美方單邊關稅措施。雙方貿易爭端暫時按下暫停鍵，為跨國貿易鏈及本港轉口業務爭取了短期的穩定喘息期。",
+     "sources": [
+      {
+       "title": "商務部斥美續奉行關稅武器化等錯誤理念 以單邊措施延續關稅戰",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882684-20261224.htm"
+      },
+      {
+       "title": "特朗普稱美中雙方同意延長貿易休戰期六個月",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882667-20261224.htm"
+      },
+      {
+       "title": "美財長稱美中同意延長釜山協議半年 將推動更多生產活動回流美國",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882653-20261224.htm"
+      }
+     ]
+    },
+    {
+     "headline": "俄烏首階段節日停火生效 雙方互作防範表態",
+     "analysis": "俄羅斯軍方在全條交火線落實臨時節日停火，烏克蘭亦表示已做好落實停火準備，惟雙方均警告若對方違規將果斷反擊。儘管這只是暫時性的局勢緩和，但仍為戰區人道救援及後續外交談判帶來微幅轉機。",
+     "sources": [
+      {
+       "title": "俄烏首階段節日停火生效",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882666-20261224.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "OpenAI籲設聯邦機構管制AI上限 特朗普政府持審慎態度",
+     "analysis": "OpenAI行政總裁建議美國政府成立專責聯邦機構為AI能力設定上限，認為AI安全問題已超越一般企業監管範疇；然而白宮方面則傾向不設額外立法，僅強調開發者需對損害承擔責任。這反映業界領袖與監管當局在AI治理路線上的分歧，未來監管架構走向將牽動全球AI技術落地節奏。",
+     "sources": [
+      {
+       "title": "OpenAI行政總裁呼籲美國設聯邦機構為AI能力設定上限財經新聞Financial News",
+       "source": "AASTOCKS.com",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTlFZlJMZVFnU1l0VzlDZWoxaDRwOUdMQkJmcVJKUFFmLXBUQVRwcXpENnhYdGx3SHhTU2hlVTZkcUNKUkR0TjliODE3MFlKamFPS2lIazNRN3hSOTQtVGk5eGVRQi1teldRNEZHTWhhTzAyc0VFWFZQM3dwZHhMNHdEdUpHdw?oc=5"
+      },
+      {
+       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+       "title": "特朗普拒額外立法監管AI 白宮：開發商需對損害負責- 國際",
+       "source": "香港文匯報",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10RTRHTWZDdF9ZV0tPWHNGbWtJalZRVURBU3BZeUF3Rkk3d084Yk1BTHNWdU0yd1lZQW55Z0ppeG1pSzRvMHM2YTRZQlBHaGJRa2l1aFVjZlF2TlUtNWRHTEJWNGNJbGdKR3RBc3d6cWh5MHIzVXZN?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "AI黑客工具氾濫 Cloudflare指12月網絡應變求助激增",
+     "analysis": "網絡安全公司Cloudflare報告指出，隨著AI黑客工具普及，12月份網絡攻擊應變求助量急升3000%，黑客利用自動化工具加速挖掘漏洞。與此同時，Palo Alto Networks宣布收購Terra Security以應對AI攻擊威脅，顯示科技企業必須盡快升級智能化防禦架構。",
+     "sources": [
+      {
+       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      },
+      {
+       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "Tesla向私人買家交付首輛無方向盤Cybercab 僅限個人用途",
+     "analysis": "Tesla在美國德州正式向私人買家交付首輛完全不設方向盤與腳踏的雙座自駕車Cybercab，車輛自行行駛送達買家住宅。惟合約規定該車現階段只限非商業用途，未獲授權不得用於載客營利，顯示無人駕駛商業載客營運仍在法規邊界探索。",
+     "sources": [
+      {
+       "title": "Tesla 無軚盤 Cybercab 首交私人買家 載客賺錢須授權",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/24/tesla-cybercab-private-delivery/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-cybercab-private-delivery"
+      },
+      {
+       "title": "Tesla delivers its first Cybercab to a private customer",
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      },
+      {
+       "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+       "source": "The Verge",
+       "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+      }
+     ]
+    },
+    {
+     "headline": "香港忠意保險網上平台遭未經授權存取 部分系統暫停運作",
+     "analysis": "香港忠意保險證實部分客戶資料遭擅自存取，為保障安全已暫停BRAVO等網上平台運作，但強調保單業務正常。事件再次反映本地金融機構面臨嚴峻的網絡安全壓力，企業在數碼轉型中需更嚴格審視雲端平台的存取控制。",
+     "sources": [
+      {
+       "title": "香港忠意保險部分客戶資料遭擅自存取 BRAVO 等平台暫停",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/23/generali-hk-customer-data-unauthorized-access-bravo/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=generali-hk-customer-data-unauthorized-access-bravo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "美通脹數據穩健美股造好 國際油價受地緣局勢緩和下挫",
+     "analysis": "美國11月核心PCE指數按年升3.4%，符合市場對利率走勢的預期，帶動道指重上5萬點關口；與此同時，因美國暫未計劃對伊朗動武，國際原油期貨單日下挫逾3%。環球資產價格隨政策預期重整，市場焦點續停留在通脹走勢與利率高企的耐力測試。",
+     "sources": [
+      {
+       "title": "道指高收325點 納指升逾1% Nvidia反彈逾4%",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882657-20261224.htm"
+      },
+      {
+       "title": "金價於1個月低位附近徘徊 通脹數據未改市場對加息預期",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882655-20261224.htm"
+      },
+      {
+       "title": "油價低收逾3% 特朗普指暫未計劃對伊朗採取軍事行動",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882654-20261224.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "臨近歲晚，外圍經貿與地緣局勢暫時錄得喘息空間，美中延長貿易休戰半年為市場注入短暫穩定，然而深層次博弈未減。在技術層面，從無方向盤自駕車落地到AI技術引發的攻防失衡，科技前沿正在重塑生活，但衍生出的精準詐騙與網絡攻擊亦呈幾何級數增長。香港企業與個人在擁抱數碼化便利的同時，必須將資訊保安與個人私隱防護提升至核心戰略層面。",
+ "en_summary": "The US and China have agreed to extend their tariff truce by six months until July, offering temporary relief to global markets. Meanwhile, holiday cyber risks are escalating, with Hong Kong authorities alerting the public to sophisticated online shopping scams and cyber threats. In the tech arena, Tesla delivered its first steering-wheel-less Cybercab to a private owner, while calls for AI safety regulation continue to face differing views between tech leaders and regulators.",
+ "date": "2026-12-24",
+ "model": "gemini-3.8-flash"
+}
