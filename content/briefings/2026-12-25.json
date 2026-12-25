@@ -1,0 +1,188 @@
+{
+ "title": "寒潮襲港與平安夜熱潮 網絡安全警示及晶片管制引關注",
+ "summary": "本港受強烈冬季季候風影響氣溫將降至9度，平安夜逾百萬人次出入境。本地相繼發生券商被黑客入侵及企業數據外洩事件；國際上美將簽署晶片出口管制法案，荷蘭法院下令禁售 Meta 智能眼鏡。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "強烈冬季季候風過境本港週末探9度 平安夜逾百萬人次出入境",
+     "analysis": "一道冷鋒橫過廣東沿岸，受到強烈冬季季候風影響，本港氣溫逐步下降，預計星期日市區最低降至9度左右。另一方面，平安夜本港迎來出入境高峰，截至當晚9時錄得超過107萬人次出入境。市民及旅客在感受濃烈節日氣氛的同時，需留意週末嚴寒天氣並關顧長者健康。",
+     "sources": [
+      {
+       "title": "本港今早各區氣溫普遍較昨日低四至五度 料周日市區最低約9度",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882808-20261225.htm"
+      },
+      {
+       "title": "天文台：冷鋒已橫過廣東沿岸 本港北風增強天氣轉冷",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882791-20261225.htm"
+      },
+      {
+       "title": "天文台料氣溫將降至晚上市區最低約14度 新界部分地區寒冷",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882785-20261225.htm"
+      },
+      {
+       "title": "截至晚上9時逾百萬人次出入境 出境及入境逾68萬及38萬人次",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882764-20261224.htm"
+      },
+      {
+       "title": "尖沙咀人頭湧湧旅客稱聖誕氣氛濃厚 有市民稱留港消費刺激經濟",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882752-20261224.htm"
+      },
+      {
+       "title": "Visitors flock to HK to soak up festive atmosphere",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882700-20261224.htm"
+      }
+     ]
+    },
+    {
+     "headline": "本地券商遭黑客入侵並繞過雙重驗證 宜家物流商爆私隱數據外洩",
+     "analysis": "本地鴻昇證券44個客戶帳戶遭未經授權登入並買入過千萬港元股票，黑客利用漏洞繞過雙重驗證；同時宜家亦確認第三方物流服務商受入侵，約1.6萬名客戶資料受影響。事件反映本港金融機構與企業在佳節期間面臨嚴峻網絡攻擊威脅，急需升級防禦架構。",
+     "sources": [
+      {
+       "title": "Ikea says delivery service hacking led to HK$1.5m scam",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882723-20261224.htm"
+      },
+      {
+       "title": "本地券商 44 帳戶遭入侵買 2400 萬股 黑客繞過雙重認證 聖誕料攻擊高峰",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/24/hongsheng-brokerage-hack/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hongsheng-brokerage-hack"
+      }
+     ]
+    },
+    {
+     "headline": "城大專業進修學院將於2027年停辦 結束35年歷史",
+     "analysis": "香港城市大學專業進修學院（SCOPE）宣佈將於2027年1月1日正式停止營運，結束其自1991年成立以來的辦學歷史。教育局表示將密切監察17個獲豁免註冊的非本地課程過渡安排，現時在讀學生可繼續修讀至畢業。此舉顯示本港大專持續教育市場正經歷結構性調整。",
+     "sources": [
+      {
+       "title": "教育局稱密切留意城大專業進修學院停收新生情況確保符合條例要求",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882767-20261225.htm"
+      },
+      {
+       "title": "城大專業進修學院 1 月 1 日正式終止營運 35 年歷史落幕 在讀生可讀至畢業",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/24/cityu-scope-closure-student-course-arrangements/learning/?utm_source=rss&utm_medium=rss&utm_campaign=cityu-scope-closure-student-course-arrangements"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "特朗普表明將簽署先進晶片出口管制法案 圍堵對華AI技術",
+     "analysis": "美國總統特朗普表示將簽署由國會通過的新出口管制法案，進一步限制中國獲取美國先進 AI 晶片技術。該法案賦予國會對先進晶片出口的監督權，並要求企業追蹤晶片流向。此舉將進一步加劇中美科技競爭，香港科技界及供應鏈企業需提防新一輪合規監管挑戰。",
+     "sources": [
+      {
+       "title": "特朗普指未來數周決定是否對古巴採取軍事行動",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882795-20261225.htm"
+      },
+      {
+       "title": "特朗普稱出口管制法案或引發很多問題但會簽署成法",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882776-20261225.htm"
+      },
+      {
+       "title": "NBC報導稱川普將很快簽署AI晶片出口管制法案",
+       "source": "Yahoo 財經",
+       "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQX1BGVGgtR1doU1VRMnRfb1UzSlNQTEUxYjRUc3Vjam15QVZJODVPM1I0S3R1WWdkTUtVaU1pTVZfbnp6czFQbEFvQ2dGTmk1NFNfc01xcDFUU3k1clBJZzRsUDRvdEV1dWttRXBvcXRrQzRHODhzV3JDRXpuU1pzSmZhYlpiWmRZdDBzQTJnQ3pKaTNGVWl4Z1VFM21wUGhCd2k3ZlBrQ01xbGEwZ1Q1VG95TVp6Znc2SVFGRXVGOFFZTlQ5aWVDZGctUzFubzM1VFNYUGk4Z1lGWmdsRk5kOElxU1ZhODVHN08zZ0M2dlRpYmJQM3hPdHBsZWo4LTZrak1IUm9sUEduNmhEdk1vRExvOENEMXZ3dTVJalY1VjRQd19QRlJyOXhMUDlvU0RfOEExRDJhZmVUd1ZR?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "廣東訂立2028年規上企業AI全覆蓋目標 商湯發佈SenseNova新模型",
+     "analysis": "廣東省宣佈新措施推動傳統製造業智能化，目標在2028年底實現規模以上企業 AI 應用全覆蓋，協助港商與中小企轉型對接。同時商湯發佈輕量級 SenseNova Decision 4B 模型，能在毫秒內完成圖文決策。相關政策與技術突破將有助港企加快融入大灣區智能化產業鏈。",
+     "sources": [
+      {
+       "title": "商湯發佈輕量級開源AI模型SenseNova Decision 4B 讀懂圖片及影片 毫秒內判斷 -",
+       "source": "IT PRO Magazine",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tQVM4VkdlR2MtNGFSbzhWX3FyQk5nSF9pZnUzR1ZCUGNlRlQ1T0FRSDJUMWFjVEZ3cmIyY0tDamhhdnVzQzJYcTFyRzVMTkZlNkVVOXFCWU9ad3M1NEtPRzA1UDU?oc=5"
+      },
+      {
+       "title": "粵規上企業2028年底AI應用全覆蓋 推新措施促傳統製造業智能化升級 助破港商及中小企對接難題",
+       "source": "香港文匯報",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMFQzNG1iQ1BpYVRnNTlBdFlHbURQWGxWVGJFc1FkclF4VkVBbW5kVlBMVDFzSHdfbTF4d1lLQzM5a0x4a1ZweFk1YmNGaElrMHZPQ1JpcDF5R3pwanNQWHl6Z0o3NkZvM2g2N3FuQUloYTlKdW1z?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "荷蘭法院下令 Meta 即時停售智能眼鏡 涉未授權私隱與AI訓練",
+     "analysis": "荷蘭阿姆斯特丹地方法院裁定 Meta 智能眼鏡私隱保護不足，且不得在缺乏法律依據下使用荷蘭居民影像訓練 AI，下令即時停售。Meta 隨即表示將提出上訴。此項裁決為穿戴式設備數據收集與 AI 模型訓練設定了嚴格的隱私監管先例，對本港相關硬體發展具重要參考價值。",
+     "sources": [
+      {
+       "title": "荷蘭有法庭裁定Meta須停售旗下智能眼鏡 Meta表明上訴",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882780-20261225.htm"
+      },
+      {
+       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+      },
+      {
+       "title": "Meta 智能眼鏡捲入偷拍爭議 荷蘭法院下令即時暫停銷售",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/24/meta-glasses-netherlands-ban/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=meta-glasses-netherlands-ban"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "大同旗下群曜數位攜手亞太智能機器 佈局智慧城市與主權AI",
+     "analysis": "大同旗下群曜數位宣佈與亞太智能機器合作，積極拓展智慧城市與主權 AI 領域的業務機會。雙方旨在結合物聯網設備數據與自主 AI 技術，推動區域基礎設施轉型。這凸顯了物聯網與人工智慧整合在智慧城市建設中的關鍵地位。",
+     "sources": [
+      {
+       "title": "大同旗下群曜數位攜手亞太智能機器，拓展智慧城市與主權AI商機-財經焦點情報站",
+       "source": "CMoney投資網誌",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUU3YS0wdjVmWS1vVjBtdzh0c3FsX3k2amlRWkJaWTdOcHctQzFYMlJ1QWxyalJxT1pYZ1liVGYyUTdIZlhxbnNKdlE4LU5vNU5NT0NDVThON3FqZU9Mem5FOXNOOUwtVko1VDVCRk1HV2QxZ3JEMjRwd3R2dmxYN3FB?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "人民幣中間價創近四年半新高 港股假期休市",
+     "analysis": "人民幣兌美元中間價報6.7004，較上日調升36點子，刷新近四年半以來的新高紀錄。與此同時，本港股市因聖誕節假期暫停交易。人民幣走強反映資金流向變化，金融市場正持續關注假期過後的匯率及港股走勢。",
+     "sources": [
+      {
+       "title": "港股假期休市",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882796-20261225.htm"
+      },
+      {
+       "title": "人民幣中間價再創近4年半新高",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1882801-20261225.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "平安夜期間本港市民外出與外遊熱情高漲，惟需注意週末寒潮保暖。與此同時，本港金融與企業接連爆發網路安全漏洞，顯示防護體系急需強化。在科技領域，美對華 AI 晶片出口限制與歐洲對穿戴式裝置的私隱監管同步收緊，香港企業與科技業界需密切評估合規風險與網絡安全防禦。",
+ "en_summary": "Hong Kong faces a cold surge as temperatures drop to 9°C, while over one million border crossings were recorded on Christmas Eve. Cybersecurity warnings rise locally with recent broker hacking and data breach cases. Internationally, the US prepares to sign new chip export controls while a Dutch court halts Meta smart glass sales over privacy concerns.",
+ "date": "2026-12-25",
+ "model": "gemini-3.5-flash"
+}
