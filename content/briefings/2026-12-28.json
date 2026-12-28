@@ -1,0 +1,209 @@
+{
+ "title": "今日重點：聖誕假終回港潮、入冬低溫8.8度與AI晶片出口變數",
+ "summary": "聖誕長假期結束，本港各大陸路口岸迎來過百萬人次出入境回港潮。同時本港氣溫跌至8.8度創入冬新低，專家指流感高峰或持續至農曆新年。國際方面，特朗普對先進AI晶片出口法案發表立場，吉利亦完成72顆低軌衛星佈局推動車聯網通信。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "聖誕長假期結束 本港各口岸迎來逾百萬人次回港潮",
+     "analysis": "聖誕長假期結束，本港各陸路口岸在假期最後一天錄得超過109萬人次出入境，深圳灣及羅湖等口岸在下午至晚上出現回港排隊人龍。這反映出港人假期北上旅遊與消費已成生活習慣，本地零售及餐飲業需加快轉型以應對消費模式轉變。市民出行前亦應預先留意口岸交通狀況。",
+     "sources": [
+      {
+       "title": "截至晚上9時 本港逾109萬人次出入境",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883019-20261227.htm"
+      },
+      {
+       "title": "Large crowds return to HK as holiday ends",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882994-20261227.htm"
+      },
+      {
+       "title": "各口岸下午出現回港人潮 深圳灣口岸往多區直通巴現排隊人龍",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883005-20261227.htm"
+      },
+      {
+       "title": "聖誕返港高峰・持續更新｜109萬人次過關 深圳灣口岸晚上現人龍",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNM2xoNU5KNi1UQmhqdWN5WmYtbDNMOV9na0xwVEpzRDlLc1c1Qnc2SGh0aE5oTk8zbE4tblFJQmZxQTctQnN4QXdhbTlwRFc0endRTVMyLWVBdUJvWUtQR2phOXAwV1dJY2kxRW13VDNnbTV2dUw0em9OcGZoR0xEQ1NfSDBBT1ZjbjkwX2lpZk1QTXpQQkpEYUhkN0pjcnZ3aTNfdFk5RURLdTQ1Mm80cUczbjhPYjhHVW01NGNuVzJBT01VRGlESlU5MTViTUo0SlVOazVxUjhZcmtDbzJqM21YN2ZGUkc3c1dLX0lxWTZ4b1UxTktHY0N2QjBRVWR0enBxUS1mU0hKR2tPUE40UXRHeklZTndpUXFOWl9tZzlWQXR1Ym96X1d4LVQ1UjBUZ0xfLWxOU09FTVJzd0NYc2txTUdiSk11WEduZlJTLXh4ZFNfZXpsZzFKaXowZExZYk5sTjkxNGJWWS11S0w0LWJkTEJuT0poMmxOelNQSGlUMWY0VEpjU29SNFV1WTRLOUJMV0tRQ1JpdVVMSW5mNU1EU1VIeldud1E?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "本港氣溫降至8.8度創入冬新低 專家指流感高峰或持續至新年",
+     "analysis": "受強烈冬季季候風影響，天文台錄得8.8度入冬以來最低氣溫，專家同時警告今季流感爆發期較往年長，或將持續至農曆新年假期。市民應及早做好保暖措施並盡快接種流感疫苗，學校及企業亦需加強環境衛生管理，防禦冬季傳播風險。",
+     "sources": [
+      {
+       "title": "許樹昌料流感爆發持續至農曆新年假期 籲盡快接種疫苗",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883009-20261227.htm"
+      },
+      {
+       "title": "今早最低氣溫8.8度 入冬以來最低紀錄",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883006-20261227.htm"
+      },
+      {
+       "title": "Flu outbreak may last till CNY, says expert",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882981-20261227.htm"
+      },
+      {
+       "title": "Observatory logs min temperature of 8.8 degrees",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882976-20261227.htm"
+      },
+      {
+       "title": "許樹昌：流感爆發或持續至農曆新年",
+       "source": "Yahoo",
+       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObTU2NWtfZjU4SE16R2JvRXJidWJRVFhBemI1cUVrNHJQSW5keEdqODlnM1RpdXJlMVY5WnUyVWlkVGZjNkI3ZjVaT3RGMGtsMkNZSUlJOEsyOEtLRU9aTmxSSXE0YmVnTzFWQkJEenZvYUNROGFjMGJWNkRZWFRNMUg1R2pPWTVwZUFITlEzdTVsZjM2ZWQ4ekhoLWhDdW9feEdQeThFVWxCaXlidFBreHVQNVQycGR5WEdFLTBhWklWV0d4NHhaOS1KdkEtcE5yQWZ6cmJRWElnTVZ5Skk2UGtsRWJhU1R1a3lUakpNVHcxZEx4VjFFbHI2VFZIb3pjV1pYbm1kUzA?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "陳茂波指明年外圍環境充滿變數 當局將以底線思維管理風險",
+     "analysis": "財政司司長陳茂波表示，展望新一年外圍經濟與地緣政治環境仍充滿變數，港府會以底線思維做好風險管理並融入國家發展大局。這提醒本港金融機構及企業在制定來年營運策略時，需提高禦險能力並積極尋求新市場突破。",
+     "sources": [
+      {
+       "title": "陳茂波：明年外圍環境仍充滿變數",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883008-20261227.htm"
+      },
+      {
+       "title": "Bottom-line mentality to cope with uncertainties: FS",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1882975-20261227.htm"
+      }
+     ]
+    },
+    {
+     "headline": "多間大學澄清無授權中介招生 警告委託中介申報或被取消資格",
+     "analysis": "消委會接獲數十宗升學中介投訴，多間本港大學澄清從未授權任何中介實施內部推薦或保證取錄，城大更表明發現委託中介申請將直接取消資格。此舉旨在防範偽造錄取通知書及不良中介詐騙，維護本港高等教育招生制度的公信力與公平性。",
+     "sources": [
+      {
+       "title": "有大學稱有中介偽造錄取通知書 倡院校到內地海外巡迴招生",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883050-20261228.htm"
+      },
+      {
+       "title": "中介稱付數十萬元可獲內推入讀 城大：中介代交申請將取消資格",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883047-20261228.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "亞太區網絡安全警報升級 AI技術引致數據洩漏與新型攻擊增加",
+     "analysis": "最新報告顯示亞太地區在年底面臨嚴峻的網絡安全威脅，包括AI輔助的網絡攻擊與數據洩漏事故顯著增加。本港企業與機構需全面檢視網絡防禦機制，加強對敏感數據的加密保護，以應對日益複雜的自動化網絡安全風險。",
+     "sources": [
+      {
+       "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+       "source": "BBC",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cc2xIenV1ZDNFVHhMcFZwSG04TFZYN180Z1ZBRWZlRFRMOFluSTVFUWVucnltc3owWU5SUFdvR3ZIU2M0bDFBa3QtSlpmQ0hIRVA1VnJxU2dUNU5JaDhVcUhNbWhqNUXSAWxBVV95cUxQd1pmQlhPRy1jMHBYdHBIdWRGU29JYlI1ZmE5SE5nUVNvV0VWaXU1S2lpQ09uYnBLV0ZoemxONEhGUDdsRnZsWUlXZ1QweEtfVkdOeWlwTWZocjlrVjBBUW1nYncyR2E5MTlpMEc?oc=5"
+      },
+      {
+       "title": "AI網絡攻擊頻生 即睇準備「末日急救包」五大錦囊｜外媒焦點",
+       "source": "TVB",
+       "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOHRlNVlfcUFLLUI4MWlHcWQ4TmNheE52MGkyQVNKdjdsTHVvV0MzQjRqUXl2cVVUM0duR095eWtST0xxVnB3bGItV09pOHR5dG5lZTNHN0lfWUJNaWtLamFGTmFDOW1ZVDkySlFLNm1lMWVySU9TVEhCQ2pOS1pTUXlQWDZmcWRmeHZlaFlxSndNZlNyNTZUSTg4eFd3eHdxYVV3TlpWZVhGaklOaDZPNjlYQWtreUJUeGZ3ek1acE1LeUZHWXBoYlZEdlcwaW1HMkR4eUs5ZDZDdGpzTllhV1UzTjEtSDlvWVBYSjhVeVNvdF9lTUNOWHFmNnMwMUxHbmphQWhHWVVjelIwT21TNE1VT3djZm9yNll6eERsREYzdjY4UGIxeGwtR2V3NEQtQXlUeHBDM2tYZEhadDEwVWFpNFFlOExQODJMZlRzQmFWQWVSUjJLREJwbnZQdw?oc=5"
+      },
+      {
+       "title": "Asia-Pacific ends 2026 on high cyber alert",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+     ]
+    },
+    {
+     "headline": "特朗普稱不會簽署先進AI晶片出口管制新法案",
+     "analysis": "美國候任總統特朗普表示不會簽署新的先進AI晶片出口管制法案，並警告過度限制可能影響地緣局勢。這預示美國未來的半導體出口政策或出現轉折，科技業界與半導體供應鏈需密切關注美方後續法案修訂細節。",
+     "sources": [
+      {
+       "title": "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtM2I5bHBTMnlhalBBTDlEWTFsZnFiMzdJRzNkdkdCSEFySDFJNmNwVmJMN2xmUUItNXJOcVlLNEUtTEhEREhkZVdZOEtoRmlOVzJkWEtaZUVCbkZXVEVjbjZGWGJkS2YxTUM0OWVDaw?oc=5"
+      },
+      {
+       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+       "source": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "吉利時空道宇完成首階段72顆低軌衛星發射 構建全球車物聯網",
+     "analysis": "吉利旗下時空道宇成功完成第一階段72顆低軌衛星部署，旨在為全球汽車、船舶及物聯網設備提供天基通信網絡支援。這標誌著低軌衛星物聯網技術步入大規模商用，將進一步推動智慧交通、物流監控及跨國車聯網應用的發展。",
+     "sources": [
+      {
+       "title": "Geely's Geespace Completes First-Phase Network of 72 Low-Orbit Satellites, Aims IoT Communications at Cars and Ships Worldwide",
+       "source": "BigGo Finance",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Zc1BLM0dpSENkbC1KQllCVGhkX2Y2dTZWdXFRcER6N1BGbWlZQ1RoQ0x2U0JGYTVIYUZzcllHMk5xbUoxcU9kb0ZTSGVfbDJDZDRWTE5qV2NkWjBKVjhnSV93M3FnTy1MWTNfRGd0TTNvMjdZd2c?oc=5"
+      },
+      {
+       "title": "China’s Geespace completes 72-satellite global IoT constellation",
+       "source": "Interesting Engineering",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXI0amhnLVRYOUV4WnRkZlBIUDU5VjZWZWVQczIyZ1hPMUhjNkxyeEdNS0JIZDVNM2E5TTMwOGU0bW1FaloydjkwTnlLTUZXQzI0dXA1OVI3ZFZHbmJxQlp0bGY1b1oxX1FqT0JycE5TeUJjM3JKNlZMdEVEc1VyLQ?oc=5"
+      },
+      {
+       "title": "China Launches 12 Satellites to Expand Global IoT Network",
+       "source": "Khaama Press",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlNVYU1NZUxhUW9Cd3I5YXdrZDFTenZtMlBGLWh2QXNLYXQyNEhwRmxQN1ZSMmVQLTBSYkMtMV91cFV4NXU3TkR5MEdhM0hKemMxZ3JMdklXaFg4WHI5U0psM09tOTVTek50U2tUS0RBWk9WcVRlYllfYVFYb1NaQ250dXlrS3NCV2ZHeXZiamVjaVZtRmc?oc=5"
+      },
+      {
+       "title": "Chinese space firm completes first phase of IoT satellite network to provide near-global coverage",
+       "source": "巴士的報",
+       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzhndGx1RmplaHVzT281TF9US3NTX1F1Rm1XVk82cEgwRVUxRUhuVlYxa0djN0RLaHVjMmlhcm9kRTcxRzhUSlVzM0JodEYzUGUzU2Z6WDJqVG5WdVVvbjBfV0VHV2cwejNUOVhERzBfUnluNURiMUtRVExNRURMek9pYm4wM2NXdndqRW0tYUN4Q0pWTFExWWRNYkRBM2tObGRyOXp4Z0ItdldrWUJDaHFvWVZ4dm9ja18tZWhVb0t0NTNkd29IWGFmOExneXg2Xy1XS1NfUGxtbkdKRThnaVFGYw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "台積電產能利用率達97% 業界預期先進製程晶圓明年調漲",
+     "analysis": "消息指台積電整體產能利用率升至97%，在AI加速器及旗艦手機晶片強勁需求帶動下，業界預期先進製程晶圓價格將有所調漲。這顯示環球AI硬體需求依然強勁，晶圓代工成本上漲或將傳導至下游消費電子產品及科技硬體市場。",
+     "sources": [
+      {
+       "title": "傳台積電整體產能利用率達 97% 先進製程晶圓明年料加價 5% 至 10%",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/27/tsmc-wafer-capacity-ai-price-hike-2027/fun-tech/?utm_source=rss&utm_medium=rss&utm_campaign=tsmc-wafer-capacity-ai-price-hike-2027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "烏克蘭首次動用國產彈道導彈成功襲擊俄羅斯境內目標",
+     "analysis": "烏克蘭總統澤連斯基證實，烏軍首次使用本土研發的彈道導彈成功打擊俄羅斯境內生產導彈部件的工廠。這顯示烏方自主武器研發能力取得實質突破，俄烏衝突的遠程打擊動態可能進一步加劇地區緊張局勢。",
+     "sources": [
+      {
+       "title": "澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883024-20261228.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "今日重點涵蓋節日過後的社會復甦、氣候衛生變化以及環球科技政策動向。本港在聖誕假期結束之際錄得大量回港人潮，配合入冬新低氣溫與流感爆發預警，市民需在日常生活中做好防護與應變。在科技與經濟層面，從特區政府強調的底線風險管理，到美國AI晶片出口政策變數及衛星物聯網基建部署，企業應密切注意外圍環境變化，靈活調配資源以應對新一年的機遇與挑戰。",
+ "en_summary": "As the Christmas holiday ends, Hong Kong experienced a massive influx of returning travelers alongside a temperature drop to a winter low of 8.8°C. Internationally, Trump addressed proposed AI chip export restrictions, while Geespace completed its 72-satellite constellation to power global IoT coverage.",
+ "date": "2026-12-28",
+ "model": "gemini-3.5-flash"
+}
