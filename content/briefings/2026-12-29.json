@@ -1,0 +1,229 @@
+{
+ "title": "Connect-IoT 今日重點：美軍空襲古巴引地緣局勢升溫 港大專院校資料疑遭暗網兜售",
+ "summary": "今日重點關注美軍軍事打擊古巴導致兩國斷交及國際地緣局勢緊張。本地方面，飛鵝山違例工程倒塌揭發黑工問題，港珠澳大橋亦將推出「智通行」免下車通關。此外，IATA公佈2027年起禁止攜帶超過100Wh行動電源登機，以及香港企業AI應用領先亞太區等科技動向。",
+ "sections": [
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "飛鵝山違例護土牆工程倒塌致死 警方拘捕5名涉案非法勞工",
+     "analysis": "飛鵝山芙蓉泌村私人斜坡發生倒塌意外，造成一名50歲工人死亡，警方重案組拘捕5名涉嫌違反逗留條件的非法勞工，屋宇署調查確認該工程屬未獲批准的違例斜坡工程。此事故暴露了私人工程聘用黑工及違規施工的安全隱患。本地建築業界及私人業主需高度警惕施工監管標準與法律責任。",
+     "sources": [
+      {
+       "title": "Five arrested after worker killed in slope collapse",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883221-20261229.htm"
+      },
+      {
+       "title": "警方重案組調查飛鵝山斜坡倒塌致命事故 5名男工人被捕",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883216-20261229.htm"
+      },
+      {
+       "title": "飛鵝山斜坡倒塌致命意外 據悉5名涉事工人被捕疑屬非法勞工",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883175-20261228.htm"
+      },
+      {
+       "title": "屋宇署正調查飛鵝山私人斜坡倒塌事件 指屬違例斜坡工程",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm"
+      },
+      {
+       "title": "飛鵝山道護土牆倒塌致命意外 據了解死者或屬非法勞工",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883165-20261228.htm"
+      },
+      {
+       "title": "Worker dies after retaining wall collapse in Sha Tin",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883162-20261228.htm"
+      },
+      {
+       "title": "飛鵝山護土牆工傷|6黑工福建乘高鐵經深圳來港 凌晨抵埗下午開工",
+       "source": "香港01",
+       "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOVHdNRkxVSV9YMWk5VGpkZmZFejdZUzRwaUZ6ejVvZlpUb3M2QlpZVDgyV0NpVW1rMU8tMUk2c1Z4TDBEb2xJQlMzVDJJLWlkaWpDQzV6M1pSQUgwYWhNbkRKYW5GVW9Nc2pWdk1QNmdUQ0tQU0lydHRSWUF6MG9IbGN4NU1ETUhDVEdhaWNtWk5CS0QtbnF1MGIzR254ZUEtR09NREJCdUxGYS1waE1GbXloWlMwbmdWR2IyUHM3VU8xWWdYM1RQa2dLVmhROU5mVUdKVnFTTmpYRm9XcUJDY2xjNHdsQ1I5ZXF5SDlJWXpFSEZXXzNZTEpOZi1HZzRVR09BUm5qbktxSkdNTGEwNlBkOHBiakkxWDhYOUVTR2k4enFFbG1hNkR1MFoxMDdkeFdxTzZUZ0hKa0RCWHgwYUZrNkRtM3ZueUYzUlc2eHlLamJnYVR4QXFXMWlKRHVvTmxoaENVdlhTanZUaFBpRGVqbXFGY2F3OS1Tckk1OEEya3FxazVHaWROeERqNXVYR2VBY2hWTDJ1VjBTbGdFT2xJbzRMTDF6UWVEMEdZdUtqUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "港珠澳大橋港口案推「智通行」先導計劃 免下車人面識別通關",
+     "analysis": "入境處將於明年1月4日起在港珠澳大橋香港口岸推出「智通行」先導計劃，已登記跨境私家車的司機與乘客過關時毋須下車及出示證件，只需透過人面識別即可完成核實。此舉能將過關時間縮短至約20秒，有效緩解大橋入境車龍。這對頻繁往來粵港澳大灣區的本港居民與企業車隊將大幅提升出行效率。",
+     "sources": [
+      {
+       "title": "陳恒鑌冀「智通行」擴展至八座位車輛 李耀培倡設臨時人手查驗",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883219-20261229.htm"
+      },
+      {
+       "title": "HK Port auto clearance to speed up HZMB crossings",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883114-20261228.htm"
+      }
+     ]
+    },
+    {
+     "headline": "美容院激光鼻鼾槍療程廣告涉誇大失實 衞生署發出12封警告信",
+     "analysis": "部分美容院及醫療中心推廣激光鼻鼾槍療程並聲稱可治療睡眠窒息症，甚至虛構獲得外國大學教授推薦，衞生署審查後認定涉嫌違反《不良廣告（醫藥）條例》並發出警告信。市民在選購此類高昂醫療消費時應保持警惕並尋求專業醫生意見。同時監管行動亦提醒消費服務業者必須嚴格遵守宣傳法規。",
+     "sources": [
+      {
+       "title": "美容院聲稱鼻鼾槍療程獲英國教授推薦 教授回覆指失實",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883226-20261229.htm"
+      },
+      {
+       "title": "多個鼻鼾槍療程廣告疑誇大 衞生署接本台查詢後發12封警告信",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883210-20261229.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "調查顯示香港企業AI融入營運領先亞太區",
+     "analysis": "最新調查指出，香港企業在將人工智能融入核心業務營運方面處於亞太區領先地位，有效帶動了生產力提升。這反映出香港企業對新技術的接受度與實踐能力相當高。此趨勢有利於本地產業數位化轉型，進一步提升香港在區域市場的整體競爭力。",
+     "sources": [
+      {
+       "title": "調查：香港企業領先亞太區將AI融入營運核心 帶動生產力提升",
+       "source": "on.cc東網",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHZIUTRyT1V1YmtMcVJydTAwZG1kcnFXOXBKNlJzRk5qaXZ3MkEtY0hyZ29tSDNhSE9xYzNjYkRzdXJyTVJZa0dqem5pb1hMV3N5MHBzY3l1SG1EYVd2bDhRQnpWZTJLX09JWDZTQkprSHdEeFpTSTBMMXJVRlJfOXZPVGs5dVQ3M3FNcXduYw?oc=5"
+      }
+     ]
+    },
+    {
+     "headline": "黑客工具結合AI自動尋找系統漏洞 攻擊效率提升達25倍",
+     "analysis": "網絡安全研究顯示，黑客工具開始結合人工智能技術自動探測網站漏洞，使網絡攻擊速度比以往傳統人手操作快25倍。這種AI武器化的趨勢對香港企業及機構的資安防禦體系構成嚴峻考驗。資安業界與企業資訊部門必須加快部署智能化防禦，以應對日益複雜的網絡威脅。",
+     "sources": [
+      {
+       "title": "網上廣傳使用 網安工具變黑客武器 結合AI探網站漏洞 自動攻擊快人手25倍 - 20261229 - 要聞",
+       "source": "明報新聞網",
+       "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxNWHJiYUI3cnFGN0Y1S283X1h0WFd6N3BOXzNTTWR1Qlh2b2ZUNEtiOEx4RkphYjF2eFlXQU8tYTdjOEFheFM5ZDdXdll0b2lGVjRvYUVUXy0zcklZcWpLRXFJcUNVcnJLeDNJU1d0ZmhMSlhoVXZDMzBxOVVCYzNobVJ0a2lOSk5zLXplSkUtcnBvMEVZVWZNaC1QdldZd3FEX0NoZVZLd0h5dE5iaGMta25fS0dlWmhmNjlnTHpiaFdYNVpuSFMxMV9ybmp6cG5NZlJ1REs4NGJnbVdZc3FGUmIxa0g3ZkdneWttbE9Uc1dpcEliTTczVkVTREJ0cnVGREowMHJLMk9wZlZEaDJnNl9KTjhycVczYzNCMGN4OF9VN3Z4cWFGMVQtRzctdHBHam12Q0NqQmxGTE9YekhsdEpOWDNFWEVSY3ZaekhuUFVIbHowMVo5TmRZY3VIRzJGUTFiWTdNczVraFVzWnJHMmQxbjFjQlpVR2NIQXd1OVBDY1hFQ213VnVseWFDN3VxcUtHNzQzeWpwNE1tWDRjM2pRV2JVaVo3NUxCd0stN0cxX0ZhSnE2NUtnSlowNW5zU3ZWbTQ2aVJHc3pOWW9IcHJoRG85VTVNQUpDN3JZS3R4WnhPZ2x4QlcyNi1JTElja251a2s4bm1aWjliNkowUA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "InnoPhase IoT 推出號稱全球最小之 Wi-Fi 7 及 GNSS 微控制器",
+     "analysis": "InnoPhase IoT 發布了標榜為全球體積最小、支援 Wi-Fi 7 與 GNSS 定位功能的微控制器（MCU）。該晶片整合了高效率無線連線與地理定位能力，極具整合優勢。這將為智慧城市、資產追蹤及各類可穿戴 IoT 設備帶來更輕巧、省電且靈活的硬體解決方案。",
+     "sources": [
+      {
+       "title": "InnoPhase IoT Launches Very Small GNSS-Enabled Wi-Fi 7 Connected MCU",
+       "source": "GPS World",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWcyMXBMSUV3TUZOdmlsYWYxM3JzMTY4ZTJhLVpIdDJPdmM2ZkpVNkVvTTQ3RTB3b2IyV3ZScGowWGZvVVZLcUZjSDVYYkRELUlkM3FzNk5LQnZrWXVBRnlPeF92XzgwS3JlS2tfdVRGb1FfdV96aHJwMnVTMjZRZ0lkdXA3blBNcGFRblpHNjVsZWtaTkhxWllB?oc=5"
+      },
+      {
+       "title": "InnoPhase IoT Claims ‘World’s Smallest’ Tri-Band Wi-Fi 7 Connected MCU",
+       "source": "All About Circuits",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVMtNjduc2JZYlMzU2FFZ3FDSVBuRFVaZWdiT0xIZlh3U1JjaTJOVk91aW9pcEVCY2laSWdOdkFKUFdMRnA2QTNpMmw0UXV2YktpRWtTWDNmem9QVmNyT3JEZ0lNS3pmWllPVzZNWTNlRjBxLVJuOWtjNHhSRHpuV0t2Mk54T1A2TlF6dnRIdjlJQWhCRFdIb0JnRnVxbkwyN19WNzN3U2F3dw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "國際航空運輸協會將於2027年起禁止攜帶逾100Wh行動電源登機",
+     "analysis": "國際航空運輸協會（IATA）修訂規例，自2027年1月1日起，旅客不得攜帶容量超過100Wh的行動電源登機，以往可經航空公司批准攜帶100至160Wh的安排亦將取消。這項新規修訂將影響頻繁出行的香港市民與商務旅客。未來選購攜帶式數碼配件及安排行程時需提前注意航空安全規範。",
+     "sources": [
+      {
+       "title": "IATA 尿袋上機新規定 2027 年元旦起逾 100Wh 禁帶",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/29/iata-power-bank-limit/life-tech/travel/?utm_source=rss&utm_medium=rss&utm_campaign=iata-power-bank-limit"
+      }
+     ]
+    },
+    {
+     "headline": "香港都會大學資料疑遭暗網兜售 賣家聲稱涉及逾65萬人數據",
+     "analysis": "網絡安全情報顯示，有人於地下論壇兜售聲稱屬於香港都會大學的數據，賣家稱涉及約65.6萬人的銀行戶口及密碼等敏感資料。此事突顯本地大專院校與機構數據安全面臨重大風險挑戰。公眾及學術界機構需要持續提高資安防範意識並妥善保護用戶個人隱私。",
+     "sources": [
+      {
+       "title": "香港都會大學資料疑遭兜售 賣家稱涉 65.6 萬人兼有銀行資料",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2026/12/29/hkmu-data-breach-dark-web-sale/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkmu-data-breach-dark-web-sale"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "美軍精準打擊古巴軍事設施 古巴強烈譴責並宣佈斷絕外交關係",
+     "analysis": "美軍對古巴哈瓦那港的軍事設施與造船廠發動精確打擊，聲稱旨在消除無人機及導彈威脅；古巴政府則痛批美方構成種族滅絕並宣布與美國斷交，國際多國亦對此極度關注。地緣政治局勢迅速升溫，不僅引發民航避飛與國際外交動盪，也加劇了全球金融市場的避險情緒。",
+     "sources": [
+      {
+       "title": "哈瓦那有民眾遊行不滿美國對古巴發動軍事打擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883228-20261229.htm"
+      },
+      {
+       "title": "王毅：反對美國任意對古巴使用武力",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883220-20261229.htm"
+      },
+      {
+       "title": "《環看天下》：美軍打擊古巴無人機設施 特朗普警告勿反擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883204-20261229.htm"
+      },
+      {
+       "title": "美國聯邦航空局延長古巴相關空域飛行限制",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883194-20261229.htm"
+      },
+      {
+       "title": "古巴外長稱所有領導人與人民並肩面對任何侵略行為",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883188-20261229.htm"
+      },
+      {
+       "title": "古巴國家主席指美國政府企圖消滅古巴 構成種族滅絕",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883187-20261229.htm"
+      },
+      {
+       "title": "美軍指攻擊機及戰鬥機仍待命 隨時準備按需要對古巴採取行動",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883186-20261229.htm"
+      },
+      {
+       "title": "特朗普指古巴秘密開發武器計劃 有理由確信遲早發生某種襲擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883185-20261229.htm"
+      },
+      {
+       "title": "馮德萊恩稱歐盟密切關注美國軍事打擊古巴後局勢發展",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883182-20261229.htm"
+      },
+      {
+       "title": "美國航空及美國西南航空取消當地周一往返佛羅里達與哈瓦那航班",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883181-20261229.htm"
+      },
+      {
+       "title": "Evening News on TV32 - Dec 28",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883163-20261228.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "從地緣政治衝突到本地違例工程意外，安全風險均提醒著個人與企業對防範措施的重要性。科技應用方面，雖然香港企業在 AI 整合上展現領先優勢，但網絡安全威脅與 AI 武器化亦同步升級，包括都會大學資料疑遭暗網兜售等事件，警惕本港機構必須全面強化數據安全防護與風險管理。",
+ "en_summary": "Today's briefing features US precision strikes against Cuba leading to severed diplomatic relations and heightened geopolitical tension. Locally, Hong Kong faces safety and technological shifts, including a fatal retaining wall collapse involving illegal workers, automated immigration clearance at HZMB, and potential data breaches at HKMU.",
+ "date": "2026-12-29",
+ "model": "gemini-3.5-flash"
+}
