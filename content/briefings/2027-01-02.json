@@ -1,0 +1,153 @@
+{
+ "title": "Connect-IoT 今日重點：美以空襲伊朗局勢升級 訪港旅客超預期",
+ "summary": "美以對伊朗發動新一輪空襲引發地緣政治關切，中東局勢再度緊張。香港旅遊業復蘇強勁，2026年訪港旅客突破5,500萬人次超越預估；同時，內地法院裁定恒大地產破產，全球AI浪潮則帶動韓國半導體出口創歷史新高。",
+ "sections": [
+  {
+   "topic": "國際",
+   "items": [
+    {
+     "headline": "美以對伊朗發動新一輪空襲 指控其研發核武與策劃暗殺",
+     "analysis": "美國與以色列證實對伊朗境內的軍事指揮及導彈發射等目標發動新一輪空襲，美方指控伊朗策劃暗殺及研發武器，伊朗則警告若遭新侵略將發動前所未有的反擊。中東局勢持續緊張可能引發國際能源價格與環球金融市場波動。這對香港作為國際金融中心及環球貿易樞紐帶來潛在市場風險與連帶影響。",
+     "sources": [
+      {
+       "title": "美以空襲伊朗 中國駐以使館提醒公民加強安全防範",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883744-20270102.htm"
+      },
+      {
+       "title": "美媒：美國和以色列對伊朗境內多個目標發動新一輪襲擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883732-20270102.htm"
+      },
+      {
+       "title": "伊朗高級官員：若敵人發動新的侵略 將面臨伊朗前所未有的反擊",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883728-20270102.htm"
+      },
+      {
+       "title": "特朗普：美國對伊朗發動新一輪打擊",
+       "source": "香港電台新聞網",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jMkQxRlpib1pWWlBWSWxTNHBuWWpkWnp2YWNnaUNGd1ZjTFcwWHdjN1lmejJ5YmdidFYwNTBiOHVuZGJKZTFMQk9wR2ctbUxpckFfTEVOUUdsb1BhUXU2bVhFY2hIdDVBbW9scThPRQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "香港",
+   "items": [
+    {
+     "headline": "2026年訪港旅客達5549萬人次 按年升一成一超出預期",
+     "analysis": "入境處初步數據顯示2026年全年訪港旅客累計達5,549萬人次，按年增長11%，超越原先預估目標。文化體育及旅遊局表示將繼續推動文體旅融合與盛事經濟。旅客人數大幅回升反映本港旅遊業復蘇勢頭良好，有利帶動零售、餐飲及酒店相關行業發展，促進本地經濟增長。",
+     "sources": [
+      {
+       "title": "去年訪港旅客按年升一成一超預期 羅淑佩指旅遊業豐收冀再創高峰",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883729-20270102.htm"
+      },
+      {
+       "title": "Evening News on TV32 - Jan 01",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883710-20270101.htm"
+      },
+      {
+       "title": "Visitor arrivals hit post-pandemic high in 2026",
+       "source": "RTHK English",
+       "link": "https://news.rthk.hk/rthk/en/component/k2/1883685-20270101.htm"
+      }
+     ]
+    },
+    {
+     "headline": "社區藥物名冊推出數日運作暢順 涵蓋151項藥物",
+     "analysis": "涵蓋151項藥物的社區藥物名冊推出數天，醫務衞生局策略採購統籌處表示整體運作暢順，當局將持續檢視電子系統及醫患經驗。在慢病共治計劃下，家庭醫生可便利地為慢性病患者處方名冊內藥物。此舉有助簡化市民基層醫療求診及用藥流程，提升社區醫療體系的整體服務效率。",
+     "sources": [
+      {
+       "title": "社區藥物名冊推出數日運作暢順 張偉麟：會檢視運作及醫患經驗",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "AI・LLM",
+   "items": [
+    {
+     "headline": "美國紐約州AI安全法正式生效 規範開發者公開安全架構",
+     "analysis": "美國紐約州AI安全法案正式生效，要求人工智能開發者必須公開其模型安全架構，並定期進行安全評估。隨著全球對AI技術的監管日益嚴格，這項法規確立了開發者的責任標準。這提醒香港科技企業與AI研發團隊在進軍國際市場時，必須更加重視模型透明度與合規性管理。",
+     "sources": [
+      {
+       "title": "美國紐約州AI安全法正式生效 開發者需公開模型安全架構並定期評估",
+       "source": "AASTOCKS.com",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmFiaDV0MlBMOFVoVFNpbHZuTVlOOVRWcTdRNTk4b0p2ejdsM0ZHYXBXc3BVeDZXcC1fWFdIY19DU2R0TG5XS3lYTi1QLW1PZEN5a3ZCeVJnNl96dTRzZmJqbThJWFJZU2pKLTlTeEVzdU55NlNYYV9QY2gyZmtNU3ViVW9ZY21CcXc?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "科技",
+   "items": [
+    {
+     "headline": "微信刷掌支付登陸澳珠渡輪航線 手機無電仍可過閘",
+     "analysis": "微信刷掌支付正式引入澳門內港至珠海灣仔渡輪航線，乘客經預先登記後在閘機刷掌一次即可同時購票與檢票，即使手機無電亦能順利入閘。這是大灣區首條支援刷掌支付的跨境航線。此項生物識別支付技術的落地應用，為大灣區智慧交通及港澳居民跨境出行提供了極大便利。",
+     "sources": [
+      {
+       "title": "微信刷掌支付登陸澳門珠海渡輪 手機無電照入閘",
+       "source": "unwire.hk",
+       "link": "https://unwire.hk/2027/01/01/wechat-palm-payment-macau-zhuhai-ferry-launch/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=wechat-palm-payment-macau-zhuhai-ferry-launch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "財經",
+   "items": [
+    {
+     "headline": "廣州中級人民法院裁定中國恒大地產集團破產",
+     "analysis": "廣州中級人民法院公告指經專項審計及資產清查後，恒大地產資產不足以清償全部債務且無人提出重整，依法裁定其破產。內地法院早前已對創始人許家印判刑，隨後展開相關法律程序。此裁決標誌著內地大型房企債務危機處置進入最終階段，香港投資者及金融機構需關注相關資產風險之處置。",
+     "sources": [
+      {
+       "title": "廣州中級人民法院裁定中國恒大地產集團破產",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm"
+      }
+     ]
+    },
+    {
+     "headline": "全球 AI 需求帶動半導體大賣 韓國全年出口創 53 年最大增幅",
+     "analysis": "韓國公佈去年12月出口按年翻倍達1,413億美元，其中半導體出口急升約2.6倍，帶動全年出口按年大升68.2%，創下53年來最大增幅。受惠於全球人工智能投資熱潮，晶片與硬件設備需求大幅攀升。這反映出全球AI產業鏈動力強勁，香港科創及電子貿易供應鏈業者可把握相關技術引進與貿易對接機遇。",
+     "sources": [
+      {
+       "title": "韓國上月出口創單月新高 全年出口創53年最大升幅",
+       "source": "香港電台",
+       "link": "https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "IoT",
+   "items": [
+    {
+     "headline": "Linux/VC2 新型 IoT 殭屍網絡出現 威脅聯網設備安全",
+     "analysis": "安全研究人員發現名為 Linux/VC2 的新型 IoT 殭屍網絡，該網絡結合了 DDoS 攻擊、代理伺服器濫用及遠端控制功能，針對物聯網裝置進行入侵。隨著家居及企業物聯網裝置普及，該類網絡威脅可能影響聯網設備運作。這凸顯了本港企業及智能家居用戶加強物聯網防護與設備安全升級的迫切性。",
+     "sources": [
+      {
+       "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+       "source": "Security Affairs",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFd6cEtIRWt4TUJWVWk0VlpTSXZVY1p5ZnVPSkZLNHBHaWlsbDdQenBYTmVTTXlDdHhlQTVPa1JqUG4wSnIwODRWN3plTENweVBBT3h1OTh5dVBqLXZPR3h1TlBOR0FGaTBnZ2hOQUVwSkF6THRwcnllZU5EZHh1bms3bkZsTTVnSU96WF9CTGxtck1QWUM2WlJ6V09uZnFpYUVqa2JPUlRvZDZDVEwyaUQ0R2RiUFF0S1kwYXNhZUs1YzdKTlHSAcsBQVVfeXFMUDhESUhxODlySVFKa25xQWNhN1RMUHl6SDZIczNYTnJ5eDBtMC0tb0dSOHZUX25iakFHcC1QMGlOSXRVQ3piWmRtSzZTMHFTdlRvbk9hTFFnSndhZzdHT1REY1paSi1GWWhQblRQcmJFWG1Ib2VOM292d0dRMFM4TjF6QmVSNTFyUDFhaThRYUIzVnVHMzlKd1RuR1JfOWtvdFlSSzZHeHdWcVJyc09ndVl2NHYxaFNBOFdVTDBmWjBMVk5MMXIxSkNiWVE?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "踏入2027年，全球科技與經濟格局正加速重塑。雖然地緣政治風險與內地房企債務處置為市場帶來不確定性，但全球對AI及半導體的需求依然強勁，成為推動經濟的新引擎。香港在推動旅遊業復蘇與升級社區醫療的同時，亦需緊貼國際AI監管與物聯網安全規範，善用大灣區科技應用落地經驗，以強化本地產業的競爭力與網絡安全韌性。",
+ "en_summary": "US and Israeli forces launched a new wave of airstrikes against Iran, heightening geopolitical tensions, while Hong Kong welcomed over 55 million visitors in 2026, exceeding official forecasts. Meanwhile, a Chinese court declared Evergrande Real Estate bankrupt, and surging AI demand drove South Korea's chip exports to historic highs.",
+ "date": "2027-01-02",
+ "model": "gemini-3.5-flash"
+}
